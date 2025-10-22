@@ -1,0 +1,1143 @@
+date,continent,grand_prix,circuit,winner_name,team,time,laps,year
+5/13/1950,Europe,Great Britain,Silverstone Circuit,Nino Farina,Alfa Romeo,2:13:23,70,1950
+5/21/1950,Europe,Monaco,Circuit de Monaco,Juan Manuel Fangio,Alfa Romeo,3:13:18,100,1950
+5/30/1950,North America,United States,Indianapolis Motor Speedway,Johnnie Parsons,Kurtis Kraft Offenhauser,2:46:55,138,1950
+6/4/1950,Europe,Switzerland,Circuit Bremgarten,Nino Farina,Alfa Romeo,2:02:53,,1950
+6/18/1950,Europe,Belgium,Circuit de Spa Francorchamps,Juan Manuel Fangio,Alfa Romeo,2:47:26,35,1950
+7/2/1950,Europe,France,Circuit de Reims Gueux,Juan Manuel Fangio,Alfa Romeo,2:57:52,64,1950
+9/3/1950,Europe,Italy,Autodromo Nazionale di Monza,Nino Farina,Alfa Romeo,2:51:17,80,1950
+5/27/1951,Europe,Switzerland,Circuit Bremgarten,Juan Manuel Fangio,Alfa Romeo,2:07:53,42,1951
+5/30/1951,North America,United States,Indianapolis Motor Speedway,Lee Wallard,Kurtis Kraft Offenhauser,3:57:38,200,1951
+6/17/1951,Europe,Belgium,Circuit de Spa Francorchamps,Nino Farina,Alfa Romeo,2:45:46,36,1951
+7/1/1951,Europe,France,Circuit de Reims Gueux,Juan Manuel Fangio,Alfa Romeo,3:22:11,77,1951
+7/1/1951,Europe,France,Circuit de Reims Gueux,Luigi Fagioli,Alfa Romeo,3:22:11,77,1951
+7/14/1951,Europe,Great Britain,Silverstone Circuit,Jose Froilan Gonzalez,Ferrari,2:42:18,90,1951
+7/29/1951,Europe,Germany,Nürburgring,Alberto Ascari,Ferrari,3:23:03,20,1951
+9/16/1951,Europe,Italy,Autodromo Nazionale di Monza,Alberto Ascari,Ferrari,2:42:39,80,1951
+10/28/1951,Europe,Spain,Circuit de Pedralbes,Juan Manuel Fangio,Alfa Romeo,2:46:54,70,1951
+5/18/1952,Europe,Switzerland,Circuit Bremgarten,Piero Taruffi,Ferrari,3:01:46,62,1952
+5/30/1952,North America,United States,Indianapolis Motor Speedway,Troy Ruttman,Kuzma Offenhauser,3:52:41,200,1952
+6/22/1952,Europe,Belgium,Circuit de Spa Francorchamps,Alberto Ascari,Ferrari,3:03:46,36,1952
+7/6/1952,Europe,France,Rouen Les Essarts,Alberto Ascari,Ferrari,3:00:00,77,1952
+7/19/1952,Europe,Great Britain,Silverstone Circuit,Alberto Ascari,Ferrari,2:44:11,85,1952
+8/3/1952,Europe,Germany,Nürburgring,Alberto Ascari,Ferrari,3:06:13,18,1952
+8/17/1952,Europe,Netherlands,Circuit Zandvoort,Alberto Ascari,Ferrari,2:53:28,90,1952
+9/7/1952,Europe,Italy,Autodromo Nazionale di Monza,Alberto Ascari,Ferrari,2:50:45,80,1952
+1/18/1953,South America,Argentina,Autódromo Oscar y Juan Gálvez,Alberto Ascari,Ferrari,3:01:04,97,1953
+5/30/1953,North America,United States,Indianapolis Motor Speedway,Bill Vukovich,Kurtis Kraft Offenhauser,3:53:01,200,1953
+6/7/1953,Europe,Netherlands,Circuit Zandvoort,Alberto Ascari,Ferrari,2:53:35,90,1953
+6/21/1953,Europe,Belgium,Circuit de Spa Francorchamps,Alberto Ascari,Ferrari,2:48:30,36,1953
+7/5/1953,Europe,France,Circuit de Reims Gueux,Mike Hawthorn,Ferrari,2:44:18,60,1953
+7/18/1953,Europe,Great Britain,Silverstone Circuit,Alberto Ascari,Ferrari,2:50:00,90,1953
+8/2/1953,Europe,Germany,Nürburgring,Nino Farina,Ferrari,3:02:25,18,1953
+8/23/1953,Europe,Switzerland,Circuit Bremgarten,Alberto Ascari,Ferrari,3:01:34,65,1953
+9/13/1953,Europe,Italy,Autodromo Nazionale di Monza,Juan Manuel Fangio,Maserati,2:49:45,80,1953
+1/17/1954,South America,Argentina,Autódromo Oscar y Juan Gálvez,Juan Manuel Fangio,Maserati,3:00:55,87,1954
+5/31/1954,North America,United States,Indianapolis Motor Speedway,Bill Vukovich,Kurtis Kraft Offenhauser,3:49:17,200,1954
+6/20/1954,Europe,Belgium,Circuit de Spa Francorchamps,Juan Manuel Fangio,Maserati,2:44:42,36,1954
+7/4/1954,Europe,France,Circuit de Reims Gueux,Juan Manuel Fangio,Mercedes-Benz,2:42:47,61,1954
+7/17/1954,Europe,Great Britain,Silverstone Circuit,Jose Froilan Gonzalez,Ferrari,2:56:14,90,1954
+8/1/1954,Europe,Germany,Nürburgring,Juan Manuel Fangio,Mercedes-Benz,3:45:45,22,1954
+8/22/1954,Europe,Switzerland,Circuit Bremgarten,Juan Manuel Fangio,Mercedes-Benz,3:00:34,66,1954
+9/5/1954,Europe,Italy,Autodromo Nazionale di Monza,Juan Manuel Fangio,Mercedes-Benz,2:47:47,80,1954
+10/24/1954,Europe,Spain,Circuit de Pedralbes,Mike Hawthorn,Ferrari,3:13:52,80,1954
+1/16/1955,South America,Argentina,Autódromo Oscar y Juan Gálvez,Juan Manuel Fangio,Mercedes-Benz,3:00:38,96,1955
+5/22/1955,Europe,Monaco,Circuit de Monaco,Maurice Trintignant,Ferrari,2:58:09,100,1955
+5/30/1955,North America,United States,Indianapolis Motor Speedway,Bob Sweikert,Kurtis Kraft Offenhauser,3:53:59,200,1955
+6/5/1955,Europe,Belgium,Circuit de Spa Francorchamps,Juan Manuel Fangio,Mercedes-Benz,2:39:29,36,1955
+6/19/1955,Europe,Netherlands,Circuit Zandvoort,Juan Manuel Fangio,Mercedes-Benz,2:54:23,100,1955
+7/16/1955,Europe,Great Britain,Aintree Circuit,Stirling Moss,Mercedes-Benz,3:07:21,90,1955
+9/11/1955,Europe,Italy,Autodromo Nazionale di Monza,Juan Manuel Fangio,Mercedes-Benz,2:25:04,50,1955
+1/22/1956,South America,Argentina,Autódromo Oscar y Juan Gálvez,Luigi Musso,Ferrari,3:00:03,98,1956
+1/22/1956,South America,Argentina,Autódromo Oscar y Juan Gálvez,Juan Manuel Fangio,Ferrari,3:00:03,98,1956
+5/13/1956,Europe,Monaco,Circuit de Monaco,Stirling Moss,Maserati,3:00:32,100,1956
+5/30/1956,North America,United States,Indianapolis Motor Speedway,Pat Flaherty,Watson Offenhauser,3:53:28,200,1956
+6/3/1956,Europe,Belgium,Circuit de Spa Francorchamps,Peter Collins,Ferrari,2:40:00,36,1956
+7/1/1956,Europe,France,Circuit de Reims Gueux,Peter Collins,Ferrari,2:34:23,61,1956
+7/14/1956,Europe,Great Britain,Silverstone Circuit,Juan Manuel Fangio,Ferrari,2:59:47,101,1956
+8/5/1956,Europe,Germany,Nürburgring,Juan Manuel Fangio,Ferrari,3:38:43,22,1956
+9/2/1956,Europe,Italy,Autodromo Nazionale di Monza,Stirling Moss,Maserati,2:23:41,50,1956
+1/13/1957,South America,Argentina,Autódromo Oscar y Juan Gálvez,Juan Manuel Fangio,Maserati,3:00:55,100,1957
+5/19/1957,Europe,Monaco,Circuit de Monaco,Juan Manuel Fangio,Maserati,3:10:12,105,1957
+5/30/1957,North America,United States,Indianapolis Motor Speedway,Sam Hanks,Epperly Offenhauser,3:41:14,200,1957
+7/7/1957,Europe,France,Rouen Les Essarts,Juan Manuel Fangio,Maserati,3:07:46,77,1957
+7/20/1957,Europe,Great Britain,Aintree Circuit,Tony Brooks,Vanwall,3:06:37,90,1957
+7/20/1957,Europe,Great Britain,Aintree Circuit,Stirling Moss,Vanwall,3:06:37,90,1957
+8/4/1957,Europe,Germany,Nürburgring,Juan Manuel Fangio,Maserati,3:30:38,22,1957
+8/18/1957,Europe,Italy,Pescara Circuit,Stirling Moss,Vanwall,2:59:22,18,1957
+9/8/1957,Europe,Italy,Autodromo Nazionale di Monza,Stirling Moss,Vanwall,2:35:03,87,1957
+1/19/1958,South America,Argentina,Autódromo Oscar y Juan Gálvez,Stirling Moss,Cooper Climax,2:19:33,80,1958
+5/18/1958,Europe,Monaco,Circuit de Monaco,Maurice Trintignant,Cooper Climax,2:52:27,100,1958
+5/26/1958,Europe,Netherlands,Circuit Zandvoort,Stirling Moss,Vanwall,2:04:49,75,1958
+5/30/1958,North America,United States,Indianapolis Motor Speedway,Jimmy Bryan,Epperly Offenhauser,3:44:13,200,1958
+6/15/1958,Europe,Belgium,Circuit de Spa Francorchamps,Tony Brooks,Vanwall,1:37:06,24,1958
+7/6/1958,Europe,France,Circuit de Reims Gueux,Mike Hawthorn,Ferrari,2:03:21,50,1958
+7/19/1958,Europe,Great Britain,Silverstone Circuit,Peter Collins,Ferrari,2:09:04,75,1958
+8/3/1958,Europe,Germany,Nürburgring,Tony Brooks,Vanwall,2:21:15,15,1958
+8/24/1958,Europe,Portugal,Circuito da Boavista,Stirling Moss,Vanwall,2:11:27,50,1958
+9/7/1958,Europe,Italy,Autodromo Nazionale di Monza,Tony Brooks,Vanwall,2:03:47,70,1958
+10/19/1958,Africa,Morocco,Ain Diab Circuit,Stirling Moss,Vanwall,2:09:15,53,1958
+5/10/1959,Europe,Monaco,Circuit de Monaco,Jack Brabham,Cooper Climax,2:55:51,100,1959
+5/30/1959,North America,United States,Indianapolis Motor Speedway,Rodger Ward,Watson Offenhauser,3:40:49,200,1959
+5/31/1959,Europe,Netherlands,Circuit Zandvoort,Jo Bonnier,BRM,2:05:26,75,1959
+7/5/1959,Europe,France,Circuit de Reims Gueux,Tony Brooks,Ferrari,2:01:26,50,1959
+7/18/1959,Europe,Great Britain,Aintree Circuit,Jack Brabham,Cooper Climax,2:30:11,75,1959
+8/2/1959,Europe,Germany,AVUS,Tony Brooks,Ferrari,2:09:31,60,1959
+8/23/1959,Europe,Portugal,Circuito de Monsanto,Stirling Moss,Cooper Climax,2:11:55,62,1959
+9/13/1959,Europe,Italy,Autodromo Nazionale di Monza,Stirling Moss,Cooper Climax,2:04:05,72,1959
+12/12/1959,North America,United States,Sebring Raceway,Bruce McLaren,Cooper Climax,2:12:35,42,1959
+2/7/1960,South America,Argentina,Autódromo Oscar y Juan Gálvez,Bruce McLaren,Cooper Climax,2:17:49,80,1960
+5/29/1960,Europe,Monaco,Circuit de Monaco,Stirling Moss,Lotus Climax,2:53:45,100,1960
+5/30/1960,North America,United States,Indianapolis Motor Speedway,Jim Rathmann,Watson Offenhauser,3:36:11,200,1960
+6/6/1960,Europe,Netherlands,Circuit Zandvoort,Jack Brabham,Cooper Climax,2:01:47,75,1960
+6/19/1960,Europe,Belgium,Circuit de Spa Francorchamps,Jack Brabham,Cooper Climax,2:21:37,36,1960
+7/3/1960,Europe,France,Circuit de Reims Gueux,Jack Brabham,Cooper Climax,1:57:24,50,1960
+7/16/1960,Europe,Great Britain,Silverstone Circuit,Jack Brabham,Cooper Climax,2:04:24,77,1960
+8/14/1960,Europe,Portugal,Circuito da Boavista,Jack Brabham,Cooper Climax,2:19:00,55,1960
+9/4/1960,Europe,Italy,Autodromo Nazionale di Monza,Phil Hill,Ferrari,2:21:09,50,1960
+11/20/1960,North America,United States,Riverside International Raceway,Stirling Moss,Lotus Climax,2:28:52,75,1960
+5/14/1961,Europe,Monaco,Circuit de Monaco,Stirling Moss,Lotus Climax,2:45:50,100,1961
+5/22/1961,Europe,Netherlands,Circuit Zandvoort,Wolfgang von Trips,Ferrari,2:01:52,75,1961
+6/18/1961,Europe,Belgium,Circuit de Spa Francorchamps,Phil Hill,Ferrari,2:03:03,30,1961
+7/2/1961,Europe,France,Circuit de Reims Gueux,Giancarlo Baghetti,Ferrari,2:14:17,52,1961
+7/15/1961,Europe,Great Britain,Aintree Circuit,Wolfgang von Trips,Ferrari,2:40:53,75,1961
+8/6/1961,Europe,Germany,Nürburgring,Stirling Moss,Lotus Climax,2:18:12,15,1961
+9/10/1961,Europe,Italy,Autodromo Nazionale di Monza,Phil Hill,Ferrari,2:03:13,43,1961
+10/8/1961,North America,United States,Watkins Glen International,Innes Ireland,Lotus Climax,2:13:45,100,1961
+5/20/1962,Europe,Netherlands,Circuit Zandvoort,Graham Hill,BRM,2:11:02,80,1962
+6/3/1962,Europe,Monaco,Circuit de Monaco,Bruce McLaren,Cooper Climax,2:46:29,100,1962
+6/17/1962,Europe,Belgium,Circuit de Spa Francorchamps,Jim Clark,Lotus Climax,2:07:32,32,1962
+7/8/1962,Europe,France,Rouen Les Essarts,Dan Gurney,Porsche,2:07:35,54,1962
+7/21/1962,Europe,Great Britain,Aintree Circuit,Jim Clark,Lotus Climax,2:26:20,75,1962
+8/5/1962,Europe,Germany,Nürburgring,Graham Hill,BRM,2:38:45,15,1962
+9/16/1962,Europe,Italy,Autodromo Nazionale di Monza,Graham Hill,BRM,2:29:08,86,1962
+10/7/1962,North America,United States,Watkins Glen International,Jim Clark,Lotus Climax,2:07:13,100,1962
+12/29/1962,Africa,South Africa,Prince George Circuit,Graham Hill,BRM,2:08:03,82,1962
+5/26/1963,Europe,Monaco,Circuit de Monaco,Graham Hill,BRM,2:41:49,100,1963
+6/9/1963,Europe,Belgium,Circuit de Spa Francorchamps,Jim Clark,Lotus Climax,2:27:47,32,1963
+6/23/1963,Europe,Netherlands,Circuit Zandvoort,Jim Clark,Lotus Climax,2:08:13,80,1963
+6/30/1963,Europe,France,Circuit de Reims Gueux,Jim Clark,Lotus Climax,2:10:54,53,1963
+7/20/1963,Europe,Great Britain,Silverstone Circuit,Jim Clark,Lotus Climax,2:14:09,82,1963
+8/4/1963,Europe,Germany,Nürburgring,John Surtees,Ferrari,2:13:06,15,1963
+9/8/1963,Europe,Italy,Autodromo Nazionale di Monza,Jim Clark,Lotus Climax,2:24:19,86,1963
+10/6/1963,North America,United States,Watkins Glen International,Graham Hill,BRM,2:19:22,110,1963
+10/27/1963,North America,Mexico,Autódromo Hermanos Rodríguez,Jim Clark,Lotus Climax,2:09:52,65,1963
+12/28/1963,Africa,South Africa,Prince George Circuit,Jim Clark,Lotus Climax,2:10:36,85,1963
+5/10/1964,Europe,Monaco,Circuit de Monaco,Graham Hill,BRM,2:41:19,100,1964
+5/24/1964,Europe,Netherlands,Circuit Zandvoort,Jim Clark,Lotus Climax,2:07:35,80,1964
+6/14/1964,Europe,Belgium,Circuit de Spa Francorchamps,Jim Clark,Lotus Climax,2:06:40,32,1964
+6/28/1964,Europe,France,Rouen Les Essarts,Dan Gurney,Brabham Climax,2:07:49,57,1964
+7/11/1964,Europe,Great Britain,Brands Hatch,Jim Clark,Lotus Climax,2:15:07,80,1964
+8/2/1964,Europe,Germany,Nürburgring,John Surtees,Ferrari,2:12:04,15,1964
+8/23/1964,Europe,Austria,Zeltweg Airfield,Lorenzo Bandini,Ferrari,2:06:18,105,1964
+9/6/1964,Europe,Italy,Autodromo Nazionale di Monza,John Surtees,Ferrari,2:10:51,78,1964
+10/4/1964,North America,United States,Watkins Glen International,Graham Hill,BRM,2:16:38,110,1964
+10/25/1964,North America,Mexico,Autódromo Hermanos Rodríguez,Dan Gurney,Brabham Climax,2:09:50,65,1964
+1/1/1965,Africa,South Africa,Prince George Circuit,Jim Clark,Lotus Climax,2:06:46,85,1965
+5/30/1965,Europe,Monaco,Circuit de Monaco,Graham Hill,BRM,2:37:39,100,1965
+6/13/1965,Europe,Belgium,Circuit de Spa Francorchamps,Jim Clark,Lotus Climax,2:23:34,32,1965
+6/27/1965,Europe,France,Charade Circuit,Jim Clark,Lotus Climax,2:14:38,40,1965
+7/10/1965,Europe,Great Britain,Silverstone Circuit,Jim Clark,Lotus Climax,2:05:25,80,1965
+7/18/1965,Europe,Netherlands,Circuit Zandvoort,Jim Clark,Lotus Climax,2:03:59,80,1965
+8/1/1965,Europe,Germany,Nürburgring,Jim Clark,Lotus Climax,2:07:52,15,1965
+9/12/1965,Europe,Italy,Autodromo Nazionale di Monza,Jackie Stewart,BRM,2:04:52,76,1965
+10/3/1965,North America,United States,Watkins Glen International,Graham Hill,BRM,2:20:36,110,1965
+10/24/1965,North America,Mexico,Autódromo Hermanos Rodríguez,Richie Ginther,Honda,2:08:32,65,1965
+5/22/1966,Europe,Monaco,Circuit de Monaco,Jackie Stewart,BRM,2:33:10,100,1966
+6/12/1966,Europe,Belgium,Circuit de Spa Francorchamps,John Surtees,Ferrari,2:09:11,28,1966
+7/3/1966,Europe,France,Circuit de Reims Gueux,Jack Brabham,Brabham Repco,1:48:31,48,1966
+7/16/1966,Europe,Great Britain,Brands Hatch,Jack Brabham,Brabham Repco,2:13:13,80,1966
+7/24/1966,Europe,Netherlands,Circuit Zandvoort,Jack Brabham,Brabham Repco,2:20:32,90,1966
+8/7/1966,Europe,Germany,Nürburgring,Jack Brabham,Brabham Repco,2:27:03,15,1966
+9/4/1966,Europe,Italy,Autodromo Nazionale di Monza,Ludovico Scarfiotti,Ferrari,1:47:14,68,1966
+10/2/1966,North America,United States,Watkins Glen International,Jim Clark,Lotus BRM,2:09:40,108,1966
+10/23/1966,North America,Mexico,Autódromo Hermanos Rodríguez,John Surtees,Cooper Maserati,2:06:35,65,1966
+1/2/1967,Africa,South Africa,Kyalami Grand Prix Circuit,Pedro Rodriguez,Cooper Maserati,2:05:45,80,1967
+5/7/1967,Europe,Monaco,Circuit de Monaco,Denny Hulme,Brabham Repco,2:34:34,100,1967
+6/4/1967,Europe,Netherlands,Circuit Zandvoort,Jim Clark,Lotus Ford,2:14:45,90,1967
+6/18/1967,Europe,Belgium,Circuit de Spa Francorchamps,Dan Gurney,Eagle Weslake,1:40:49,28,1967
+7/2/1967,Europe,France,Bugatti Au Mans,Jack Brabham,Brabham Repco,2:13:21,80,1967
+7/15/1967,Europe,Great Britain,Silverstone Circuit,Jim Clark,Lotus Ford,1:59:25,80,1967
+8/6/1967,Europe,Germany,Nürburgring,Denny Hulme,Brabham Repco,2:05:55,15,1967
+8/27/1967,North America,Canada,Mosport International Raceway,Jack Brabham,Brabham Repco,2:40:40,90,1967
+9/10/1967,Europe,Italy,Autodromo Nazionale di Monza,John Surtees,Honda,1:43:45,68,1967
+10/1/1967,North America,United States,Watkins Glen International,Jim Clark,Lotus Ford,2:03:13,108,1967
+10/22/1967,North America,Mexico,Autódromo Hermanos Rodríguez,Jim Clark,Lotus Ford,1:59:28,65,1967
+1/1/1968,Africa,South Africa,Kyalami Grand Prix Circuit,Jim Clark,Lotus Ford,1:53:56,80,1968
+5/12/1968,Europe,Spain,Circuito Permanente del Jarama,Graham Hill,Lotus Ford,2:15:20,90,1968
+5/26/1968,Europe,Monaco,Circuit de Monaco,Graham Hill,Lotus Ford,2:00:32,80,1968
+6/9/1968,Europe,Belgium,Circuit de Spa Francorchamps,Bruce McLaren,McLaren Ford,1:40:02,28,1968
+6/23/1968,Europe,Netherlands,Circuit Zandvoort,Jackie Stewart,Matra Ford,2:46:11,90,1968
+7/7/1968,Europe,France,Rouen Les Essarts,Jacky Ickx,Ferrari,2:25:40,60,1968
+7/20/1968,Europe,Great Britain,Brands Hatch,Jo Siffert,Lotus Ford,2:01:20,80,1968
+8/4/1968,Europe,Germany,Nürburgring,Jackie Stewart,Matra Ford,2:19:03,14,1968
+9/8/1968,Europe,Italy,Autodromo Nazionale di Monza,Denny Hulme,McLaren Ford,1:40:14,68,1968
+9/22/1968,North America,Canada,Circuit Mont Tremblant,Denny Hulme,McLaren Ford,2:27:11,90,1968
+10/6/1968,North America,United States,Watkins Glen International,Jackie Stewart,Matra Ford,1:59:20,108,1968
+11/3/1968,North America,Mexico,Autódromo Hermanos Rodríguez,Graham Hill,Lotus Ford,1:56:43,65,1968
+3/1/1969,Africa,South Africa,Kyalami Grand Prix Circuit,Jackie Stewart,Matra Ford,1:50:39,80,1969
+5/4/1969,Europe,Spain,Montjuïc circuit,Jackie Stewart,Matra Ford,2:16:53,90,1969
+5/18/1969,Europe,Monaco,Circuit de Monaco,Graham Hill,Lotus Ford,1:56:59,80,1969
+6/21/1969,Europe,Netherlands,Circuit Zandvoort,Jackie Stewart,Matra Ford,2:06:42,90,1969
+7/6/1969,Europe,France,Charade Circuit,Jackie Stewart,Matra Ford,1:56:47,38,1969
+7/19/1969,Europe,Great Britain,Silverstone Circuit,Jackie Stewart,Matra Ford,1:55:55,84,1969
+8/3/1969,Europe,Germany,Nürburgring,Jacky Ickx,Brabham Ford,1:49:55,14,1969
+9/7/1969,Europe,Italy,Autodromo Nazionale di Monza,Jackie Stewart,Matra Ford,1:39:11,68,1969
+9/20/1969,North America,Canada,Mosport International Raceway,Jacky Ickx,Brabham Ford,1:59:25,90,1969
+10/5/1969,North America,United States,Watkins Glen International,Jochen Rindt,Lotus Ford,1:57:56,108,1969
+10/19/1969,North America,Mexico,Autódromo Hermanos Rodríguez,Denny Hulme,McLaren Ford,1:54:08,65,1969
+3/7/1970,Africa,South Africa,Kyalami Grand Prix Circuit,Jack Brabham,Brabham Ford,1:49:34,80,1970
+4/19/1970,Europe,Spain,Circuito Permanente del Jarama,Jackie Stewart,March Ford,2:10:58,90,1970
+5/10/1970,Europe,Monaco,Circuit de Monaco,Jochen Rindt,Lotus Ford,1:54:36,80,1970
+6/7/1970,Europe,Belgium,Circuit de Spa Francorchamps,Pedro Rodriguez,BRM,1:38:09,28,1970
+6/21/1970,Europe,Netherlands,Circuit Zandvoort,Jochen Rindt,Lotus Ford,1:50:43,80,1970
+7/5/1970,Europe,France,Charade Circuit,Jochen Rindt,Lotus Ford,1:55:57,38,1970
+7/18/1970,Europe,Great Britain,Brands Hatch,Jochen Rindt,Lotus Ford,1:57:02,80,1970
+8/2/1970,Europe,Germany,Hockenheimring,Jochen Rindt,Lotus Ford,1:42:00,50,1970
+8/16/1970,Europe,Austria,Red Bull Ring,Jacky Ickx,Ferrari,1:42:17,60,1970
+9/6/1970,Europe,Italy,Autodromo Nazionale di Monza,Clay Regazzoni,Ferrari,1:39:06,68,1970
+9/20/1970,North America,Canada,Circuit Mont Tremblant,Jacky Ickx,Ferrari,2:21:18,90,1970
+10/4/1970,North America,United States,Watkins Glen International,Emerson Fittipaldi,Lotus Ford,1:57:32,108,1970
+10/25/1970,North America,Mexico,Autódromo Hermanos Rodríguez,Jacky Ickx,Ferrari,1:53:28,65,1970
+3/6/1971,Africa,South Africa,Kyalami Grand Prix Circuit,Mario Andretti,Ferrari,1:47:35,79,1971
+4/18/1971,Europe,Spain,Montjuïc circuit,Jackie Stewart,Tyrrell Ford,1:49:03,75,1971
+5/23/1971,Europe,Monaco,Circuit de Monaco,Jackie Stewart,Tyrrell Ford,1:52:21,80,1971
+6/20/1971,Europe,Netherlands,Circuit Zandvoort,Jacky Ickx,Ferrari,1:56:20,70,1971
+7/4/1971,Europe,France,Circuit Paul Ricard,Jackie Stewart,Tyrrell Ford,1:46:41,55,1971
+7/17/1971,Europe,Great Britain,Silverstone Circuit,Jackie Stewart,Tyrrell Ford,1:31:31,68,1971
+8/1/1971,Europe,Germany,Nürburgring,Jackie Stewart,Tyrrell Ford,1:29:15,12,1971
+8/15/1971,Europe,Austria,Red Bull Ring,Jo Siffert,BRM,1:30:23,54,1971
+9/5/1971,Europe,Italy,Autodromo Nazionale di Monza,Peter Gethin,BRM,1:18:12,55,1971
+9/19/1971,North America,Canada,Mosport International Raceway,Jackie Stewart,Tyrrell Ford,1:55:12,64,1971
+10/3/1971,North America,United States,Watkins Glen International,Francois Cevert,Tyrrell Ford,1:43:51,59,1971
+1/23/1972,South America,Argentina,Autódromo Oscar y Juan Gálvez,Jackie Stewart,Tyrrell Ford,1:57:58,95,1972
+3/4/1972,Africa,South Africa,Kyalami Grand Prix Circuit,Denny Hulme,McLaren Ford,1:45:49,79,1972
+5/1/1972,Europe,Spain,Circuito Permanente del Jarama,Emerson Fittipaldi,Lotus Ford,2:03:41,90,1972
+5/14/1972,Europe,Monaco,Circuit de Monaco,Jean-Pierre Beltoise,BRM,2:26:54,80,1972
+6/4/1972,Europe,Belgium,Nivelles Baulers,Emerson Fittipaldi,Lotus Ford,1:44:06,85,1972
+7/2/1972,Europe,France,Charade Circuit,Jackie Stewart,Tyrrell Ford,1:52:21,38,1972
+7/15/1972,Europe,Great Britain,Brands Hatch,Emerson Fittipaldi,Lotus Ford,1:47:50,76,1972
+7/30/1972,Europe,Germany,Nürburgring,Jacky Ickx,Ferrari,1:42:12,14,1972
+8/13/1972,Europe,Austria,Red Bull Ring,Emerson Fittipaldi,Lotus Ford,1:29:16,54,1972
+9/10/1972,Europe,Italy,Autodromo Nazionale di Monza,Emerson Fittipaldi,Lotus Ford,1:29:58,55,1972
+9/24/1972,North America,Canada,Mosport International Raceway,Jackie Stewart,Tyrrell Ford,1:43:16,80,1972
+10/8/1972,North America,United States,Watkins Glen International,Jackie Stewart,Tyrrell Ford,1:41:45,59,1972
+1/28/1973,South America,Argentina,Autódromo Oscar y Juan Gálvez,Emerson Fittipaldi,Lotus Ford,1:56:18,96,1973
+2/11/1973,South America,Brazil,Autodromo José Carlos Pace,Emerson Fittipaldi,Lotus Ford,1:43:55,40,1973
+3/3/1973,Africa,South Africa,Kyalami Grand Prix Circuit,Jackie Stewart,Tyrrell Ford,1:43:11,79,1973
+4/29/1973,Europe,Spain,Montjuïc circuit,Emerson Fittipaldi,Lotus Ford,1:48:18,75,1973
+5/20/1973,Europe,Belgium,Circuit Zolder,Jackie Stewart,Tyrrell Ford,1:42:13,70,1973
+6/3/1973,Europe,Monaco,Circuit de Monaco,Jackie Stewart,Tyrrell Ford,1:57:44,78,1973
+6/17/1973,Europe,Sweden,Scandinavian Raceway,Denny Hulme,McLaren Ford,1:56:46,80,1973
+7/1/1973,Europe,France,Circuit Paul Ricard,Ronnie Peterson,Lotus Ford,1:41:36,54,1973
+7/14/1973,Europe,Great Britain,Silverstone Circuit,Peter Revson,McLaren Ford,1:29:18,67,1973
+7/29/1973,Europe,Netherlands,Circuit Zandvoort,Jackie Stewart,Tyrrell Ford,1:39:12,72,1973
+8/5/1973,Europe,Germany,Nürburgring,Jackie Stewart,Tyrrell Ford,1:42:03,14,1973
+8/19/1973,Europe,Austria,Red Bull Ring,Ronnie Peterson,Lotus Ford,1:28:48,54,1973
+9/9/1973,Europe,Italy,Autodromo Nazionale di Monza,Ronnie Peterson,Lotus Ford,1:29:17,55,1973
+9/23/1973,North America,Canada,Mosport International Raceway,Peter Revson,McLaren Ford,1:59:04,80,1973
+10/7/1973,North America,United States,Watkins Glen International,Ronnie Peterson,Lotus Ford,1:41:15,59,1973
+1/13/1974,South America,Argentina,Autódromo Oscar y Juan Gálvez,Denny Hulme,McLaren Ford,1:41:02,53,1974
+1/27/1974,South America,Brazil,Autodromo José Carlos Pace,Emerson Fittipaldi,McLaren Ford,1:24:37,32,1974
+3/30/1974,Africa,South Africa,Kyalami Grand Prix Circuit,Carlos Reutemann,Brabham Ford,1:42:40,78,1974
+4/28/1974,Europe,Spain,Circuito Permanente del Jarama,Niki Lauda,Ferrari,2:00:29,84,1974
+5/12/1974,Europe,Belgium,Nivelles Baulers,Emerson Fittipaldi,McLaren Ford,1:44:20,85,1974
+5/26/1974,Europe,Monaco,Circuit de Monaco,Ronnie Peterson,Lotus Ford,1:58:03,78,1974
+6/9/1974,Europe,Sweden,Scandinavian Raceway,Jody Scheckter,Tyrrell Ford,1:58:31,80,1974
+6/23/1974,Europe,Netherlands,Circuit Zandvoort,Niki Lauda,Ferrari,1:43:00,75,1974
+7/7/1974,Europe,France,Circuit Dijon Prenois,Ronnie Peterson,Lotus Ford,1:21:55,80,1974
+7/20/1974,Europe,Great Britain,Brands Hatch,Jody Scheckter,Tyrrell Ford,1:43:02,75,1974
+8/4/1974,Europe,Germany,Nürburgring,Clay Regazzoni,Ferrari,1:41:35,14,1974
+8/18/1974,Europe,Austria,Red Bull Ring,Carlos Reutemann,Brabham Ford,1:28:44,54,1974
+9/8/1974,Europe,Italy,Autodromo Nazionale di Monza,Ronnie Peterson,Lotus Ford,1:22:56,52,1974
+9/22/1974,North America,Canada,Mosport International Raceway,Emerson Fittipaldi,McLaren Ford,1:40:26,80,1974
+10/6/1974,North America,United States,Watkins Glen International,Carlos Reutemann,Brabham Ford,1:40:21,59,1974
+1/12/1975,South America,Argentina,Autódromo Oscar y Juan Gálvez,Emerson Fittipaldi,McLaren Ford,1:39:26,53,1975
+1/26/1975,South America,Brazil,Autodromo José Carlos Pace,Carlos Pace,Brabham Ford,1:44:41,40,1975
+3/1/1975,Africa,South Africa,Kyalami Grand Prix Circuit,Jody Scheckter,Tyrrell Ford,1:43:16,78,1975
+4/27/1975,Europe,Spain,Montjuïc circuit,Jochen Mass,McLaren Ford,0:42:53,29,1975
+5/11/1975,Europe,Monaco,Circuit de Monaco,Niki Lauda,Ferrari,2:01:21,75,1975
+5/25/1975,Europe,Belgium,Circuit Zolder,Niki Lauda,Ferrari,1:43:53,70,1975
+6/8/1975,Europe,Sweden,Scandinavian Raceway,Niki Lauda,Ferrari,1:59:18,80,1975
+6/22/1975,Europe,Netherlands,Circuit Zandvoort,James Hunt,Hesketh Ford,1:46:57,75,1975
+7/6/1975,Europe,France,Circuit Paul Ricard,Niki Lauda,Ferrari,1:40:18,54,1975
+7/19/1975,Europe,Great Britain,Silverstone Circuit,Emerson Fittipaldi,McLaren Ford,1:22:05,56,1975
+8/3/1975,Europe,Germany,Nürburgring,Carlos Reutemann,Brabham Ford,1:41:14,14,1975
+8/17/1975,Europe,Austria,Red Bull Ring,Vittorio Brambilla,March Ford,0:57:56,29,1975
+9/7/1975,Europe,Italy,Autodromo Nazionale di Monza,Clay Regazzoni,Ferrari,1:22:42,52,1975
+10/5/1975,North America,United States,Watkins Glen International,Niki Lauda,Ferrari,1:42:58,59,1975
+1/25/1976,South America,Brazil,Autodromo José Carlos Pace,Niki Lauda,Ferrari,1:45:16,40,1976
+3/6/1976,Africa,South Africa,Kyalami Grand Prix Circuit,Niki Lauda,Ferrari,1:42:18,78,1976
+3/28/1976,North America,United States,Long Beach Street Circuit,Clay Regazzoni,Ferrari,1:53:18,80,1976
+5/2/1976,Europe,Spain,Circuito Permanente del Jarama,James Hunt,McLaren Ford,1:42:20,75,1976
+5/16/1976,Europe,Belgium,Circuit Zolder,Niki Lauda,Ferrari,1:42:53,70,1976
+5/30/1976,Europe,Monaco,Circuit de Monaco,Niki Lauda,Ferrari,1:59:51,78,1976
+6/13/1976,Europe,Sweden,Scandinavian Raceway,Jody Scheckter,Tyrrell Ford,1:46:53,72,1976
+7/4/1976,Europe,France,Circuit Paul Ricard,James Hunt,McLaren Ford,1:40:58,54,1976
+7/18/1976,Europe,Great Britain,Brands Hatch,Niki Lauda,Ferrari,1:44:19,76,1976
+8/1/1976,Europe,Germany,Nürburgring,James Hunt,McLaren Ford,1:41:42,14,1976
+8/15/1976,Europe,Austria,Red Bull Ring,John Watson,Penske Ford,1:30:07,54,1976
+8/29/1976,Europe,Netherlands,Circuit Zandvoort,James Hunt,McLaren Ford,1:44:52,75,1976
+9/12/1976,Europe,Italy,Autodromo Nazionale di Monza,Ronnie Peterson,March Ford,1:30:35,52,1976
+10/3/1976,North America,Canada,Mosport International Raceway,James Hunt,McLaren Ford,1:40:09,80,1976
+10/10/1976,North America,United States,Watkins Glen International,James Hunt,McLaren Ford,1:42:40,59,1976
+10/24/1976,Asia,Japan,Fuji Speedway,Mario Andretti,Lotus Ford,1:43:58,73,1976
+1/9/1977,South America,Argentina,Autódromo Oscar y Juan Gálvez,Jody Scheckter,Wolf Ford,1:40:11,53,1977
+1/23/1977,South America,Brazil,Autodromo José Carlos Pace,Carlos Reutemann,Ferrari,1:45:07,40,1977
+3/5/1977,Africa,South Africa,Kyalami Grand Prix Circuit,Niki Lauda,Ferrari,1:42:21,78,1977
+4/3/1977,North America,United States,Long Beach Street Circuit,Mario Andretti,Lotus Ford,1:51:35,80,1977
+5/8/1977,Europe,Spain,Circuito Permanente del Jarama,Mario Andretti,Lotus Ford,1:42:52,75,1977
+5/22/1977,Europe,Monaco,Circuit de Monaco,Jody Scheckter,Wolf Ford,1:57:52,76,1977
+6/5/1977,Europe,Belgium,Circuit Zolder,Gunnar Nilsson,Lotus Ford,1:55:05,70,1977
+6/19/1977,Europe,Sweden,Scandinavian Raceway,Jacques Laffite,Ligier Matra,1:46:55,72,1977
+7/3/1977,Europe,France,Circuit Dijon Prenois,Mario Andretti,Lotus Ford,1:39:40,80,1977
+7/16/1977,Europe,Great Britain,Silverstone Circuit,James Hunt,McLaren Ford,1:31:46,68,1977
+7/31/1977,Europe,Germany,Hockenheimring,Niki Lauda,Ferrari,1:31:48,47,1977
+8/14/1977,Europe,Austria,Red Bull Ring,Alan Jones,Shadow Ford,1:37:16,54,1977
+8/28/1977,Europe,Netherlands,Circuit Zandvoort,Niki Lauda,Ferrari,1:41:45,75,1977
+9/11/1977,Europe,Italy,Autodromo Nazionale di Monza,Mario Andretti,Lotus Ford,1:27:50,52,1977
+10/2/1977,North America,United States,Watkins Glen International,James Hunt,McLaren Ford,1:58:23,59,1977
+10/9/1977,North America,Canada,Mosport International Raceway,Jody Scheckter,Wolf Ford,1:40:00,80,1977
+10/23/1977,Asia,Japan,Fuji Speedway,James Hunt,McLaren Ford,1:31:51,73,1977
+1/15/1978,South America,Argentina,Autódromo Oscar y Juan Gálvez,Mario Andretti,Lotus Ford,1:37:04,52,1978
+1/29/1978,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Carlos Reutemann,Ferrari,1:49:59,63,1978
+3/4/1978,Africa,South Africa,Kyalami Grand Prix Circuit,Ronnie Peterson,Lotus Ford,1:42:15,78,1978
+4/2/1978,North America,United States,Long Beach Street Circuit,Carlos Reutemann,Ferrari,1:52:01,80,1978
+5/7/1978,Europe,Monaco,Circuit de Monaco,Patrick Depailler,Tyrrell Ford,1:55:14,75,1978
+5/21/1978,Europe,Belgium,Circuit Zolder,Mario Andretti,Lotus Ford,1:39:52,70,1978
+6/4/1978,Europe,Spain,Circuito Permanente del Jarama,Mario Andretti,Lotus Ford,1:41:47,75,1978
+6/17/1978,Europe,Sweden,Scandinavian Raceway,Niki Lauda,Brabham Alfa Romeo,1:41:00,70,1978
+7/2/1978,Europe,France,Circuit Paul Ricard,Mario Andretti,Lotus Ford,1:38:51,54,1978
+7/16/1978,Europe,Great Britain,Brands Hatch,Carlos Reutemann,Ferrari,1:42:12,76,1978
+7/30/1978,Europe,Germany,Hockenheimring,Mario Andretti,Lotus Ford,1:28:00,45,1978
+8/13/1978,Europe,Austria,Red Bull Ring,Ronnie Peterson,Lotus Ford,1:41:21,54,1978
+8/27/1978,Europe,Netherlands,Circuit Zandvoort,Mario Andretti,Lotus Ford,1:41:04,75,1978
+9/10/1978,Europe,Italy,Autodromo Nazionale di Monza,Niki Lauda,Brabham Alfa Romeo,1:07:04,40,1978
+10/1/1978,North America,United States,Watkins Glen International,Carlos Reutemann,Ferrari,1:40:48,59,1978
+10/8/1978,North America,Canada,Circuit Gilles Villeneuve,Gilles Villeneuve,Ferrari,1:57:49,70,1978
+1/21/1979,South America,Argentina,Autódromo Oscar y Juan Gálvez,Jacques Laffite,Ligier Ford,1:36:03,53,1979
+2/4/1979,South America,Brazil,Autodromo José Carlos Pace,Jacques Laffite,Ligier Ford,1:40:09,40,1979
+3/3/1979,Africa,South Africa,Kyalami Grand Prix Circuit,Gilles Villeneuve,Ferrari,1:41:49,78,1979
+4/8/1979,North America,United States,Long Beach Street Circuit,Gilles Villeneuve,Ferrari,1:50:25,80,1979
+4/29/1979,Europe,Spain,Circuito Permanente del Jarama,Patrick Depailler,Ligier Ford,1:39:11,75,1979
+5/13/1979,Europe,Belgium,Circuit Zolder,Jody Scheckter,Ferrari,1:39:59,70,1979
+5/27/1979,Europe,Monaco,Circuit de Monaco,Jody Scheckter,Ferrari,1:55:22,76,1979
+7/1/1979,Europe,France,Circuit Dijon Prenois,Jean-Pierre Jabouille,Renault,1:35:20,80,1979
+7/14/1979,Europe,Great Britain,Silverstone Circuit,Clay Regazzoni,Williams Ford,1:26:11,68,1979
+7/29/1979,Europe,Germany,Hockenheimring,Alan Jones,Williams Ford,1:24:48,45,1979
+8/12/1979,Europe,Austria,Red Bull Ring,Alan Jones,Williams Ford,1:27:38,54,1979
+8/26/1979,Europe,Netherlands,Circuit Zandvoort,Alan Jones,Williams Ford,1:41:19,75,1979
+9/9/1979,Europe,Italy,Autodromo Nazionale di Monza,Jody Scheckter,Ferrari,1:22:00,50,1979
+9/30/1979,North America,Canada,Circuit Gilles Villeneuve,Alan Jones,Williams Ford,1:52:06,72,1979
+10/7/1979,North America,United States,Watkins Glen International,Gilles Villeneuve,Ferrari,1:52:17,59,1979
+1/13/1980,South America,Argentina,Autódromo Oscar y Juan Gálvez,Alan Jones,Williams Ford,1:43:24,53,1980
+1/27/1980,South America,Brazil,Autodromo José Carlos Pace,Rene Arnoux,Renault,1:40:01,40,1980
+3/1/1980,Africa,South Africa,Kyalami Grand Prix Circuit,Rene Arnoux,Renault,1:36:52,78,1980
+3/30/1980,North America,United States,Watkins Glen International,Nelson Piquet,Brabham Ford,1:50:18,80,1980
+5/4/1980,Europe,Belgium,Circuit Zolder,Didier Pironi,Ligier Ford,1:38:46,72,1980
+5/18/1980,Europe,Monaco,Circuit de Monaco,Carlos Reutemann,Williams Ford,1:55:34,76,1980
+6/29/1980,Europe,France,Circuit Paul Ricard,Alan Jones,Williams Ford,1:32:43,54,1980
+7/13/1980,Europe,Great Britain,Brands Hatch,Alan Jones,Williams Ford,1:34:49,76,1980
+8/10/1980,Europe,Germany,Hockenheimring,Jacques Laffite,Ligier Ford,1:22:59,45,1980
+8/17/1980,Europe,Austria,Red Bull Ring,Jean-Pierre Jabouille,Renault,1:26:15,54,1980
+8/31/1980,Europe,Netherlands,Circuit Zandvoort,Nelson Piquet,Brabham Ford,1:38:13,72,1980
+9/14/1980,Europe,Italy,Autodromo Internazionale Enzo e Dino Ferrari,Nelson Piquet,Brabham Ford,1:38:07,60,1980
+9/28/1980,North America,Canada,Circuit Gilles Villeneuve,Alan Jones,Williams Ford,1:46:45,70,1980
+10/5/1980,North America,United States,Watkins Glen International,Alan Jones,Williams Ford,1:34:36,59,1980
+3/15/1981,North America,United States,Long Beach Street Circuit,Alan Jones,Williams Ford,1:50:41,80,1981
+3/29/1981,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Carlos Reutemann,Williams Ford,2:00:23,62,1981
+4/12/1981,South America,Argentina,Autódromo Oscar y Juan Gálvez,Nelson Piquet,Brabham Ford,1:34:32,53,1981
+5/3/1981,Europe,San Marino,Imola,Nelson Piquet,Brabham Ford,1:51:23,60,1981
+5/17/1981,Europe,Belgium,Circuit Zolder,Carlos Reutemann,Williams Ford,1:16:31,54,1981
+5/31/1981,Europe,Monaco,Circuit de Monaco,Gilles Villeneuve,Ferrari,1:54:23,76,1981
+6/21/1981,Europe,Spain,Circuito Permanente del Jarama,Gilles Villeneuve,Ferrari,1:46:35,80,1981
+7/5/1981,Europe,France,Circuit Dijon Prenois,Alain Prost,Renault,1:35:48,80,1981
+7/18/1981,Europe,Great Britain,Silverstone Circuit,John Watson,McLaren Ford,1:26:54,68,1981
+8/2/1981,Europe,Germany,Hockenheimring,Nelson Piquet,Brabham Ford,1:25:55,45,1981
+8/16/1981,Europe,Austria,Red Bull Ring,Jacques Laffite,Ligier Matra,1:27:36,53,1981
+8/30/1981,Europe,Netherlands,Circuit Zandvoort,Alain Prost,Renault,1:40:22,72,1981
+9/13/1981,Europe,Italy,Autodromo Nazionale di Monza,Alain Prost,Renault,1:26:33,52,1981
+9/27/1981,North America,Canada,Circuit Gilles Villeneuve,Jacques Laffite,Ligier Matra,2:01:25,63,1981
+10/17/1981,North America,United States,Long Beach Street Circuit,Alan Jones,Williams Ford,1:44:09,75,1981
+1/23/1982,Africa,South Africa,Kyalami Grand Prix Circuit,Alain Prost,Renault,1:32:08,77,1982
+3/21/1982,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Alain Prost,Renault,1:44:33,63,1982
+4/4/1982,North America,United States,Long Beach Street Circuit,Niki Lauda,McLaren Ford,1:58:25,75,1982
+4/25/1982,Europe,San Marino,Imola,Didier Pironi,Ferrari,1:36:38,60,1982
+5/9/1982,Europe,Belgium,Circuit Zolder,John Watson,McLaren Ford,1:35:41,70,1982
+5/23/1982,Europe,Monaco,Circuit de Monaco,Riccardo Patrese,Brabham Ford,1:54:11,76,1982
+6/6/1982,North America,United States,Detroit Street Circuit,John Watson,McLaren Ford,1:58:41,62,1982
+6/13/1982,North America,Canada,Circuit Gilles Villeneuve,Nelson Piquet,Brabham BMW,1:46:39,70,1982
+7/3/1982,Europe,Netherlands,Circuit Zandvoort,Didier Pironi,Ferrari,1:38:03,72,1982
+7/18/1982,Europe,Great Britain,Brands Hatch,Niki Lauda,McLaren Ford,1:35:33,76,1982
+7/25/1982,Europe,France,Circuit Paul Ricard,Rene Arnoux,Renault,1:33:33,54,1982
+8/8/1982,Europe,Germany,Hockenheimring,Patrick Tambay,Ferrari,1:27:25,45,1982
+8/15/1982,Europe,Austria,Red Bull Ring,Elio de Angelis,Lotus Ford,1:25:02,53,1982
+8/29/1982,Europe,Switzerland,Circuit Bremgarten,Keke Rosberg,Williams Ford,1:32:41,80,1982
+9/12/1982,Europe,Italy,Autodromo Nazionale di Monza,Rene Arnoux,Renault,1:22:25,52,1982
+9/25/1982,North America,United States,Caesars Palace Grand Prix Circuit,Michele Alboreto,Tyrrell Ford,1:41:56,75,1982
+3/13/1983,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Nelson Piquet,Brabham BMW,1:48:27,63,1983
+3/27/1983,North America,United States,Long Beach Street Circuit,John Watson,McLaren Ford,1:53:34,75,1983
+4/17/1983,Europe,France,Circuit Paul Ricard,Alain Prost,Renault,1:34:13,54,1983
+5/1/1983,Europe,San Marino,Imola,Patrick Tambay,Ferrari,1:37:52,60,1983
+5/15/1983,Europe,Monaco,Circuit de Monaco,Keke Rosberg,Williams Ford,1:56:38,76,1983
+5/22/1983,Europe,Belgium,Circuit de Spa Francorchamps,Alain Prost,Renault,1:27:11,40,1983
+6/5/1983,North America,United States,Detroit Street Circuit,Michele Alboreto,Tyrrell Ford,1:50:53,60,1983
+6/12/1983,North America,Canada,Circuit Gilles Villeneuve,Rene Arnoux,Ferrari,1:48:31,70,1983
+7/16/1983,Europe,Great Britain,Brands Hatch,Alain Prost,Renault,1:24:39,67,1983
+8/7/1983,Europe,Germany,Hockenheimring,Rene Arnoux,Ferrari,1:27:10,45,1983
+8/14/1983,Europe,Austria,Red Bull Ring,Alain Prost,Renault,1:24:32,53,1983
+8/28/1983,Europe,Netherlands,Circuit Zandvoort,Rene Arnoux,Ferrari,1:38:41,72,1983
+9/11/1983,Europe,Italy,Autodromo Nazionale di Monza,Nelson Piquet,Brabham BMW,1:23:10,52,1983
+9/25/1983,Europe,Great Britain,Brands Hatch,Nelson Piquet,Brabham BMW,1:36:45,76,1983
+10/15/1983,Africa,South Africa,Kyalami Grand Prix Circuit,Riccardo Patrese,Brabham BMW,1:33:25,77,1983
+3/25/1984,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Alain Prost,McLaren TAG,1:42:34,61,1984
+4/7/1984,Africa,South Africa,Kyalami Grand Prix Circuit,Niki Lauda,McLaren TAG,1:29:23,75,1984
+4/29/1984,Europe,Belgium,Circuit Zolder,Michele Alboreto,Ferrari,1:36:32,70,1984
+5/6/1984,Europe,San Marino,Imola,Alain Prost,McLaren TAG,1:36:53,60,1984
+5/20/1984,Europe,France,Circuit Dijon Prenois,Niki Lauda,McLaren TAG,1:31:11,79,1984
+6/3/1984,Europe,Monaco,Circuit de Monaco,Alain Prost,McLaren TAG,1:01:07,31,1984
+6/17/1984,North America,Canada,Circuit Gilles Villeneuve,Nelson Piquet,Brabham BMW,1:46:23,70,1984
+6/24/1984,North America,United States,Detroit Street Circuit,Nelson Piquet,Brabham BMW,1:55:41,63,1984
+7/8/1984,North America,United States,Dallas Fair Park,Keke Rosberg,Williams Honda,2:01:22,67,1984
+7/22/1984,Europe,Great Britain,Brands Hatch,Niki Lauda,McLaren TAG,1:29:28,71,1984
+8/5/1984,Europe,Germany,Hockenheimring,Alain Prost,McLaren TAG,1:24:43,44,1984
+8/19/1984,Europe,Austria,Red Bull Ring,Niki Lauda,McLaren TAG,1:21:12,51,1984
+8/26/1984,Europe,Netherlands,Circuit Zandvoort,Alain Prost,McLaren TAG,1:37:21,71,1984
+9/9/1984,Europe,Italy,Autodromo Nazionale di Monza,Niki Lauda,McLaren TAG,1:20:29,51,1984
+10/7/1984,Europe,Germany,Nürburgring,Alain Prost,McLaren TAG,1:35:13,67,1984
+10/21/1984,Europe,Portugal,Autódromo do Estoril,Alain Prost,McLaren TAG,1:41:11,70,1984
+4/7/1985,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Alain Prost,McLaren TAG,1:41:26,61,1985
+4/21/1985,Europe,Portugal,Autódromo do Estoril,Ayrton Senna,Lotus Renault,2:00:28,67,1985
+5/5/1985,Europe,San Marino,Imola,Elio de Angelis,Lotus Renault,1:34:35,60,1985
+5/19/1985,Europe,Monaco,Circuit de Monaco,Alain Prost,McLaren TAG,1:51:58,78,1985
+6/16/1985,North America,Canada,Circuit Gilles Villeneuve,Michele Alboreto,Ferrari,1:46:01,70,1985
+6/23/1985,North America,United States,Detroit Street Circuit,Keke Rosberg,Williams Honda,1:55:39,63,1985
+7/7/1985,Europe,France,Circuit Paul Ricard,Nelson Piquet,Brabham BMW,1:31:46,53,1985
+7/21/1985,Europe,Great Britain,Brands Hatch,Alain Prost,McLaren TAG,1:18:10,65,1985
+8/4/1985,Europe,Germany,Nürburgring,Michele Alboreto,Ferrari,1:35:31,67,1985
+8/18/1985,Europe,Austria,Red Bull Ring,Alain Prost,McLaren TAG,1:20:12,52,1985
+8/25/1985,Europe,Netherlands,Circuit Zandvoort,Niki Lauda,McLaren TAG,1:32:29,70,1985
+9/8/1985,Europe,Italy,Autodromo Nazionale di Monza,Alain Prost,McLaren TAG,1:17:59,51,1985
+9/15/1985,Europe,Belgium,Circuit de Spa Francorchamps,Ayrton Senna,Lotus Renault,1:34:19,43,1985
+10/6/1985,Europe,Great Britain,Brands Hatch,Nigel Mansell,Williams Honda,1:32:58,75,1985
+10/19/1985,Africa,South Africa,Kyalami Grand Prix Circuit,Nigel Mansell,Williams Honda,1:28:22,75,1985
+11/3/1985,Oceania,Australia,Adelaide Street Circuit,Keke Rosberg,Williams Honda,2:00:40,82,1985
+3/23/1986,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Nelson Piquet,Williams Honda,1:39:32,61,1986
+4/13/1986,Europe,Spain,Circuito Permanente de Jerez,Ayrton Senna,Lotus Renault,1:48:47,72,1986
+4/27/1986,Europe,San Marino,Imola,Alain Prost,McLaren TAG,1:32:28,60,1986
+5/11/1986,Europe,Monaco,Circuit de Monaco,Alain Prost,McLaren TAG,1:55:41,78,1986
+5/25/1986,Europe,Belgium,Circuit de Spa Francorchamps,Nigel Mansell,Williams Honda,1:27:57,43,1986
+6/15/1986,North America,Canada,Circuit Gilles Villeneuve,Nigel Mansell,Williams Honda,1:42:26,69,1986
+6/22/1986,North America,United States,Detroit Street Circuit,Ayrton Senna,Lotus Renault,1:51:12,63,1986
+7/6/1986,Europe,France,Circuit Paul Ricard,Nigel Mansell,Williams Honda,1:37:19,80,1986
+7/13/1986,Europe,Great Britain,Brands Hatch,Nigel Mansell,Williams Honda,1:30:38,75,1986
+7/27/1986,Europe,Germany,Hockenheimring,Nelson Piquet,Williams Honda,1:22:08,44,1986
+8/10/1986,Europe,Hungary,Hungaroring,Nelson Piquet,Williams Honda,2:00:34,76,1986
+8/17/1986,Europe,Austria,Red Bull Ring,Alain Prost,McLaren TAG,1:21:22,52,1986
+9/7/1986,Europe,Italy,Autodromo Nazionale di Monza,Nelson Piquet,Williams Honda,1:17:42,51,1986
+9/21/1986,Europe,Portugal,Autódromo do Estoril,Nigel Mansell,Williams Honda,1:37:21,70,1986
+10/12/1986,North America,Mexico,Autódromo Hermanos Rodríguez,Gerhard Berger,Benetton BMW,1:33:18,68,1986
+10/26/1986,Oceania,Australia,Adelaide Street Circuit,Alain Prost,McLaren TAG,1:54:20,82,1986
+4/12/1987,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Alain Prost,McLaren TAG,1:39:45,61,1987
+5/3/1987,Europe,San Marino,Imola,Nigel Mansell,Williams Honda,1:31:24,59,1987
+5/17/1987,Europe,Belgium,Circuit de Spa Francorchamps,Alain Prost,McLaren TAG,1:27:03,43,1987
+5/31/1987,Europe,Monaco,Circuit de Monaco,Ayrton Senna,Lotus Honda,1:57:54,78,1987
+6/21/1987,North America,United States,Detroit Street Circuit,Ayrton Senna,Lotus Honda,1:50:16,63,1987
+7/5/1987,Europe,France,Circuit Paul Ricard,Nigel Mansell,Williams Honda,1:37:03,80,1987
+7/12/1987,Europe,Great Britain,Silverstone Circuit,Nigel Mansell,Williams Honda,1:19:11,65,1987
+7/26/1987,Europe,Germany,Hockenheimring,Nelson Piquet,Williams Honda,1:21:25,44,1987
+8/9/1987,Europe,Hungary,Hungaroring,Nelson Piquet,Williams Honda,1:59:26,76,1987
+8/16/1987,Europe,Austria,Red Bull Ring,Nigel Mansell,Williams Honda,1:18:44,52,1987
+9/6/1987,Europe,Italy,Autodromo Nazionale di Monza,Nelson Piquet,Williams Honda,1:14:47,50,1987
+9/20/1987,Europe,Portugal,Autódromo do Estoril,Alain Prost,McLaren TAG,1:37:03,70,1987
+9/27/1987,Europe,Spain,Circuito Permanente de Jerez,Nigel Mansell,Williams Honda,1:49:12,72,1987
+10/18/1987,North America,Mexico,Autódromo Hermanos Rodríguez,Nigel Mansell,Williams Honda,1:26:24,63,1987
+11/1/1987,Asia,Japan,Suzuka International Racing Course,Gerhard Berger,Ferrari,1:32:58,51,1987
+11/15/1987,Oceania,Australia,Adelaide Street Circuit,Gerhard Berger,Ferrari,1:52:56,82,1987
+4/3/1988,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Alain Prost,McLaren Honda,1:36:06,60,1988
+5/1/1988,Europe,San Marino,Imola,Ayrton Senna,McLaren Honda,1:32:41,60,1988
+5/15/1988,Europe,Monaco,Circuit de Monaco,Alain Prost,McLaren Honda,1:57:17,78,1988
+5/29/1988,North America,Mexico,Autódromo Hermanos Rodríguez,Alain Prost,McLaren Honda,1:30:15,67,1988
+6/12/1988,North America,Canada,Circuit Gilles Villeneuve,Ayrton Senna,McLaren Honda,1:39:46,69,1988
+6/19/1988,North America,United States,Detroit Street Circuit,Ayrton Senna,McLaren Honda,1:54:56,63,1988
+7/3/1988,Europe,France,Circuit Paul Ricard,Alain Prost,McLaren Honda,1:37:37,80,1988
+7/10/1988,Europe,Great Britain,Silverstone Circuit,Ayrton Senna,McLaren Honda,1:33:16,65,1988
+7/24/1988,Europe,Germany,Hockenheimring,Ayrton Senna,McLaren Honda,1:32:54,44,1988
+8/7/1988,Europe,Hungary,Hungaroring,Ayrton Senna,McLaren Honda,1:57:47,76,1988
+8/28/1988,Europe,Belgium,Circuit de Spa Francorchamps,Ayrton Senna,McLaren Honda,1:28:00,43,1988
+9/11/1988,Europe,Italy,Autodromo Nazionale di Monza,Gerhard Berger,Ferrari,1:17:39,51,1988
+9/25/1988,Europe,Portugal,Autódromo do Estoril,Alain Prost,McLaren Honda,1:37:40,70,1988
+10/2/1988,Europe,Spain,Circuito Permanente de Jerez,Alain Prost,McLaren Honda,1:48:43,72,1988
+10/30/1988,Asia,Japan,Suzuka International Racing Course,Ayrton Senna,McLaren Honda,1:33:26,51,1988
+11/13/1988,Oceania,Australia,Adelaide Street Circuit,Alain Prost,McLaren Honda,1:53:14,82,1988
+3/26/1989,South America,Brazil,Autódromo Internacional do Rio de Janeiro,Nigel Mansell,Ferrari,1:38:58,61,1989
+4/23/1989,Europe,San Marino,Imola,Ayrton Senna,McLaren Honda,1:26:51,58,1989
+5/7/1989,Europe,Monaco,Circuit de Monaco,Ayrton Senna,McLaren Honda,1:53:33,77,1989
+5/28/1989,North America,Mexico,Autódromo Hermanos Rodríguez,Ayrton Senna,McLaren Honda,1:35:21,69,1989
+6/4/1989,North America,United States,Phoenix Street Circuit,Alain Prost,McLaren Honda,2:01:33,75,1989
+6/18/1989,North America,Canada,Circuit Gilles Villeneuve,Thierry Boutsen,Williams Renault,2:01:24,69,1989
+7/9/1989,Europe,France,Circuit Paul Ricard,Alain Prost,McLaren Honda,1:38:29,80,1989
+7/16/1989,Europe,Great Britain,Silverstone Circuit,Alain Prost,McLaren Honda,1:19:22,64,1989
+7/30/1989,Europe,Germany,Hockenheimring,Ayrton Senna,McLaren Honda,1:21:43,45,1989
+8/13/1989,Europe,Hungary,Hungaroring,Nigel Mansell,Ferrari,1:49:38,77,1989
+8/27/1989,Europe,Belgium,Circuit de Spa Francorchamps,Ayrton Senna,McLaren Honda,1:40:54,44,1989
+9/10/1989,Europe,Italy,Autodromo Nazionale di Monza,Alain Prost,McLaren Honda,1:19:27,53,1989
+9/24/1989,Europe,Portugal,Autódromo do Estoril,Gerhard Berger,Ferrari,1:36:48,71,1989
+10/1/1989,Europe,Spain,Circuito Permanente de Jerez,Ayrton Senna,McLaren Honda,1:47:48,72,1989
+10/22/1989,Asia,Japan,Suzuka International Racing Course,Alessandro Nannini,Benetton Ford,1:35:06,53,1989
+11/5/1989,Oceania,Australia,Adelaide Street Circuit,Thierry Boutsen,Williams Renault,2:00:17,70,1989
+3/11/1990,North America,United States,Phoenix Street Circuit,Ayrton Senna,McLaren Honda,1:52:32,72,1990
+3/25/1990,South America,Brazil,Autodromo José Carlos Pace,Alain Prost,Ferrari,1:37:21,71,1990
+5/13/1990,Europe,San Marino,Imola,Riccardo Patrese,Williams Renault,1:30:55,61,1990
+5/27/1990,Europe,Monaco,Circuit de Monaco,Ayrton Senna,McLaren Honda,1:52:46,78,1990
+6/10/1990,North America,Canada,Circuit Gilles Villeneuve,Ayrton Senna,McLaren Honda,1:42:56,70,1990
+6/24/1990,North America,Mexico,Autódromo Hermanos Rodríguez,Alain Prost,Ferrari,1:32:35,69,1990
+7/8/1990,Europe,France,Circuit Paul Ricard,Alain Prost,Ferrari,1:33:29,80,1990
+7/15/1990,Europe,Great Britain,Silverstone Circuit,Alain Prost,Ferrari,1:18:30,64,1990
+7/29/1990,Europe,Germany,Hockenheimring,Ayrton Senna,McLaren Honda,1:20:47,45,1990
+8/12/1990,Europe,Hungary,Hungaroring,Thierry Boutsen,Williams Renault,1:49:30,77,1990
+8/26/1990,Europe,Belgium,Circuit de Spa Francorchamps,Ayrton Senna,McLaren Honda,1:26:31,44,1990
+9/9/1990,Europe,Italy,Autodromo Nazionale di Monza,Ayrton Senna,McLaren Honda,1:17:57,53,1990
+9/23/1990,Europe,Portugal,Autódromo do Estoril,Nigel Mansell,Ferrari,1:22:11,61,1990
+9/30/1990,Europe,Spain,Circuito Permanente de Jerez,Alain Prost,Ferrari,1:48:01,73,1990
+10/21/1990,Asia,Japan,Suzuka International Racing Course,Nelson Piquet,Benetton Ford,1:34:36,53,1990
+11/4/1990,Oceania,Australia,Adelaide Street Circuit,Nelson Piquet,Benetton Ford,1:49:44,81,1990
+3/10/1991,North America,United States,Phoenix Street Circuit,Ayrton Senna,McLaren Honda,2:00:47,81,1991
+3/24/1991,South America,Brazil,Autodromo José Carlos Pace,Ayrton Senna,McLaren Honda,1:38:28,71,1991
+4/28/1991,Europe,San Marino,Imola,Ayrton Senna,McLaren Honda,1:35:14,61,1991
+5/12/1991,Europe,Monaco,Circuit de Monaco,Ayrton Senna,McLaren Honda,1:53:02,78,1991
+6/2/1991,North America,Canada,Circuit Gilles Villeneuve,Nelson Piquet,Benetton Ford,1:38:51,69,1991
+6/16/1991,North America,Mexico,Autódromo Hermanos Rodríguez,Riccardo Patrese,Williams Renault,1:29:52,67,1991
+7/7/1991,Europe,France,Circuit de Nevers Magny Cours,Nigel Mansell,Williams Renault,1:38:00,72,1991
+7/14/1991,Europe,Great Britain,Silverstone Circuit,Nigel Mansell,Williams Renault,1:27:35,59,1991
+7/28/1991,Europe,Germany,Hockenheimring,Nigel Mansell,Williams Renault,1:19:29,45,1991
+8/11/1991,Europe,Hungary,Hungaroring,Ayrton Senna,McLaren Honda,1:49:12,77,1991
+8/25/1991,Europe,Belgium,Circuit de Spa Francorchamps,Ayrton Senna,McLaren Honda,1:27:17,44,1991
+9/8/1991,Europe,Italy,Autodromo Nazionale di Monza,Nigel Mansell,Williams Renault,1:17:54,53,1991
+9/22/1991,Europe,Portugal,Autódromo do Estoril,Riccardo Patrese,Williams Renault,1:35:42,71,1991
+9/29/1991,Europe,Spain,Circuit de Barcelona Catalunya,Nigel Mansell,Williams Renault,1:38:41,65,1991
+10/20/1991,Asia,Japan,Suzuka International Racing Course,Gerhard Berger,McLaren Honda,1:32:10,53,1991
+11/3/1991,Oceania,Australia,Adelaide Street Circuit,Ayrton Senna,McLaren Honda,0:24:34,14,1991
+3/1/1992,Africa,South Africa,Kyalami Grand Prix Circuit,Nigel Mansell,Williams Renault,1:36:45,72,1992
+3/22/1992,North America,Mexico,Autódromo Hermanos Rodríguez,Nigel Mansell,Williams Renault,1:31:53,69,1992
+4/5/1992,South America,Brazil,Autodromo José Carlos Pace,Nigel Mansell,Williams Renault,1:36:51,71,1992
+5/3/1992,Europe,Spain,Circuit de Barcelona Catalunya,Nigel Mansell,Williams Renault,1:56:10,65,1992
+5/17/1992,Europe,San Marino,Imola,Nigel Mansell,Williams Renault,1:28:40,60,1992
+5/31/1992,Europe,Monaco,Circuit de Monaco,Ayrton Senna,McLaren Honda,1:50:59,78,1992
+6/14/1992,North America,Canada,Circuit Gilles Villeneuve,Gerhard Berger,McLaren Honda,1:37:08,69,1992
+7/5/1992,Europe,France,Circuit de Nevers Magny Cours,Nigel Mansell,Williams Renault,1:38:08,69,1992
+7/12/1992,Europe,Great Britain,Silverstone Circuit,Nigel Mansell,Williams Renault,1:25:42,59,1992
+7/26/1992,Europe,Germany,Hockenheimring,Nigel Mansell,Williams Renault,1:18:22,45,1992
+8/16/1992,Europe,Hungary,Hungaroring,Ayrton Senna,McLaren Honda,1:46:19,77,1992
+8/30/1992,Europe,Belgium,Circuit de Spa Francorchamps,Michael Schumacher,Benetton Ford,1:36:10,44,1992
+9/13/1992,Europe,Italy,Autodromo Nazionale di Monza,Ayrton Senna,McLaren Honda,1:18:15,53,1992
+9/27/1992,Europe,Portugal,Autódromo do Estoril,Nigel Mansell,Williams Renault,1:34:46,71,1992
+10/25/1992,Asia,Japan,Suzuka International Racing Course,Riccardo Patrese,Williams Renault,1:33:09,53,1992
+11/8/1992,Oceania,Australia,Adelaide Street Circuit,Gerhard Berger,McLaren Honda,1:46:54,82,1992
+3/14/1993,Africa,South Africa,Kyalami Grand Prix Circuit,Alain Prost,Williams Renault,1:38:45,72,1993
+3/28/1993,South America,Brazil,Autodromo José Carlos Pace,Ayrton Senna,McLaren Ford,1:51:15,71,1993
+4/11/1993,Europe,Great Britain,Silverstone Circuit,Ayrton Senna,McLaren Ford,1:50:46,76,1993
+4/25/1993,Europe,San Marino,Imola,Alain Prost,Williams Renault,1:33:20,61,1993
+5/9/1993,Europe,Spain,Circuit de Barcelona Catalunya,Alain Prost,Williams Renault,1:32:27,65,1993
+5/23/1993,Europe,Monaco,Circuit de Monaco,Ayrton Senna,McLaren Ford,1:52:10,78,1993
+6/13/1993,North America,Canada,Circuit Gilles Villeneuve,Alain Prost,Williams Renault,1:36:41,69,1993
+7/4/1993,Europe,France,Circuit de Nevers Magny Cours,Alain Prost,Williams Renault,1:38:35,72,1993
+7/11/1993,Europe,Great Britain,Silverstone Circuit,Alain Prost,Williams Renault,1:25:38,59,1993
+7/25/1993,Europe,Germany,Hockenheimring,Alain Prost,Williams Renault,1:18:40,45,1993
+8/15/1993,Europe,Hungary,Hungaroring,Damon Hill,Williams Renault,1:47:39,77,1993
+8/29/1993,Europe,Belgium,Circuit de Spa Francorchamps,Damon Hill,Williams Renault,1:24:32,44,1993
+9/12/1993,Europe,Italy,Autodromo Nazionale di Monza,Damon Hill,Williams Renault,1:17:07,53,1993
+9/26/1993,Europe,Portugal,Autódromo do Estoril,Michael Schumacher,Benetton Ford,1:32:46,71,1993
+10/24/1993,Asia,Japan,Suzuka International Racing Course,Ayrton Senna,McLaren Ford,1:40:27,53,1993
+11/7/1993,Oceania,Australia,Adelaide Street Circuit,Ayrton Senna,McLaren Ford,1:43:27,79,1993
+3/27/1994,South America,Brazil,Autodromo José Carlos Pace,Michael Schumacher,Benetton Ford,1:35:38,71,1994
+4/17/1994,Asia,Japan,TI Circuit Aida,Michael Schumacher,Benetton Ford,1:46:01,83,1994
+5/1/1994,Europe,San Marino,Imola,Michael Schumacher,Benetton Ford,1:28:28,58,1994
+5/15/1994,Europe,Monaco,Circuit de Monaco,Michael Schumacher,Benetton Ford,1:49:55,78,1994
+5/29/1994,Europe,Spain,Circuit de Barcelona Catalunya,Damon Hill,Williams Renault,1:36:14,65,1994
+6/12/1994,North America,Canada,Circuit Gilles Villeneuve,Michael Schumacher,Benetton Ford,1:44:31,69,1994
+7/3/1994,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Benetton Ford,1:38:35,72,1994
+7/10/1994,Europe,Great Britain,Silverstone Circuit,Damon Hill,Williams Renault,1:30:03,60,1994
+7/31/1994,Europe,Germany,Hockenheimring,Gerhard Berger,Ferrari,1:22:37,45,1994
+8/14/1994,Europe,Hungary,Hungaroring,Michael Schumacher,Benetton Ford,1:48:00,77,1994
+8/28/1994,Europe,Belgium,Circuit de Spa Francorchamps,Damon Hill,Williams Renault,1:28:47,44,1994
+9/11/1994,Europe,Italy,Autodromo Nazionale di Monza,Damon Hill,Williams Renault,1:18:02,53,1994
+9/25/1994,Europe,Portugal,Autódromo do Estoril,Damon Hill,Williams Renault,1:41:10,71,1994
+10/16/1994,Europe,Spain,Circuit de Barcelona Catalunya,Michael Schumacher,Benetton Ford,1:40:26,69,1994
+11/6/1994,Asia,Japan,Suzuka International Racing Course,Damon Hill,Williams Renault,1:55:53,50,1994
+11/13/1994,Oceania,Australia,Adelaide Street Circuit,Nigel Mansell,Williams Renault,1:47:51,81,1994
+3/26/1995,South America,Brazil,Autodromo José Carlos Pace,Michael Schumacher,Benetton Renault,1:38:34,71,1995
+4/9/1995,South America,Argentina,Autódromo Oscar y Juan Gálvez,Damon Hill,Williams Renault,1:51:39,71,1995
+4/30/1995,Europe,San Marino,Imola,Damon Hill,Williams Renault,1:41:42,63,1995
+5/14/1995,Europe,Spain,Circuit de Barcelona Catalunya,Michael Schumacher,Benetton Renault,1:34:20,65,1995
+5/28/1995,Europe,Monaco,Circuit de Monaco,Michael Schumacher,Benetton Renault,1:53:11,78,1995
+6/11/1995,North America,Canada,Circuit Gilles Villeneuve,Jean Alesi,Ferrari,1:46:31,69,1995
+7/2/1995,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Benetton Renault,1:38:28,72,1995
+7/16/1995,Europe,Great Britain,Silverstone Circuit,Johnny Herbert,Benetton Renault,1:34:35,61,1995
+7/30/1995,Europe,Germany,Hockenheimring,Michael Schumacher,Benetton Renault,1:22:56,45,1995
+8/13/1995,Europe,Hungary,Hungaroring,Damon Hill,Williams Renault,1:46:25,77,1995
+8/27/1995,Europe,Belgium,Circuit de Spa Francorchamps,Michael Schumacher,Benetton Renault,1:36:47,44,1995
+9/10/1995,Europe,Italy,Autodromo Nazionale di Monza,Johnny Herbert,Benetton Renault,1:18:27,53,1995
+9/24/1995,Europe,Portugal,Autódromo do Estoril,David Coulthard,Williams Renault,1:41:52,71,1995
+10/1/1995,Europe,Germany,Nürburgring,Michael Schumacher,Benetton Renault,1:39:59,67,1995
+10/22/1995,Asia,Japan,TI Circuit Aida,Michael Schumacher,Benetton Renault,1:48:49,83,1995
+10/29/1995,Asia,Japan,Suzuka International Racing Course,Michael Schumacher,Benetton Renault,1:36:52,53,1995
+11/12/1995,Oceania,Australia,Adelaide Street Circuit,Damon Hill,Williams Renault,1:49:15,81,1995
+3/10/1996,Oceania,Australia,Albert Park Circuit,Damon Hill,Williams Renault,1:32:50,58,1996
+3/31/1996,South America,Brazil,Autodromo José Carlos Pace,Damon Hill,Williams Renault,1:49:52,71,1996
+4/7/1996,South America,Argentina,Autódromo Oscar y Juan Gálvez,Damon Hill,Williams Renault,1:54:55,72,1996
+4/28/1996,Europe,Germany,Nürburgring,Jacques Villeneuve,Williams Renault,1:33:26,67,1996
+5/5/1996,Europe,San Marino,Imola,Damon Hill,Williams Renault,1:35:26,63,1996
+5/19/1996,Europe,Monaco,Circuit de Monaco,Olivier Panis,Ligier Mugen Honda,2:00:45,75,1996
+6/2/1996,Europe,Spain,Circuit de Barcelona Catalunya,Michael Schumacher,Ferrari,1:59:49,65,1996
+6/16/1996,North America,Canada,Circuit Gilles Villeneuve,Damon Hill,Williams Renault,1:36:03,69,1996
+6/30/1996,Europe,France,Circuit de Nevers Magny Cours,Damon Hill,Williams Renault,1:36:28,72,1996
+7/14/1996,Europe,Great Britain,Silverstone Circuit,Jacques Villeneuve,Williams Renault,1:33:00,61,1996
+7/28/1996,Europe,Germany,Hockenheimring,Damon Hill,Williams Renault,1:21:43,45,1996
+8/11/1996,Europe,Hungary,Hungaroring,Jacques Villeneuve,Williams Renault,1:46:21,77,1996
+8/25/1996,Europe,Belgium,Circuit de Spa Francorchamps,Michael Schumacher,Ferrari,1:28:15,44,1996
+9/8/1996,Europe,Italy,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1:17:43,53,1996
+9/22/1996,Europe,Portugal,Autódromo do Estoril,Jacques Villeneuve,Williams Renault,1:40:22,70,1996
+10/13/1996,Asia,Japan,Suzuka International Racing Course,Damon Hill,Williams Renault,1:32:33,52,1996
+3/9/1997,Oceania,Australia,Albert Park Circuit,David Coulthard,McLaren Mercedes,1:30:28,58,1997
+3/30/1997,South America,Brazil,Autodromo José Carlos Pace,Jacques Villeneuve,Williams Renault,1:36:06,72,1997
+4/13/1997,South America,Argentina,Autódromo Oscar y Juan Gálvez,Jacques Villeneuve,Williams Renault,1:52:01,72,1997
+4/27/1997,Europe,San Marino,Imola,Heinz-Harald Frentzen,Williams Renault,1:31:00,62,1997
+5/11/1997,Europe,Monaco,Circuit de Monaco,Michael Schumacher,Ferrari,2:00:05,62,1997
+5/25/1997,Europe,Spain,Circuit de Barcelona Catalunya,Jacques Villeneuve,Williams Renault,1:30:35,64,1997
+6/15/1997,North America,Canada,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1:17:40,54,1997
+6/29/1997,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Ferrari,1:38:50,72,1997
+7/13/1997,Europe,Great Britain,Silverstone Circuit,Jacques Villeneuve,Williams Renault,1:28:01,59,1997
+7/27/1997,Europe,Germany,Hockenheimring,Gerhard Berger,Benetton Renault,1:20:59,45,1997
+8/10/1997,Europe,Hungary,Hungaroring,Jacques Villeneuve,Williams Renault,1:45:47,77,1997
+8/24/1997,Europe,Belgium,Circuit de Spa Francorchamps,Michael Schumacher,Ferrari,1:33:46,44,1997
+9/7/1997,Europe,Italy,Autodromo Nazionale di Monza,David Coulthard,McLaren Mercedes,1:17:04,53,1997
+9/21/1997,Europe,Austria,Red Bull Ring,Jacques Villeneuve,Williams Renault,1:27:35,71,1997
+9/28/1997,Europe,Germany,Nürburgring,Jacques Villeneuve,Williams Renault,1:31:27,67,1997
+10/12/1997,Asia,Japan,Suzuka International Racing Course,Michael Schumacher,Ferrari,1:29:48,53,1997
+10/26/1997,Europe,Spain,Circuito Permanente de Jerez,Mika Hakkinen,McLaren Mercedes,1:38:57,69,1997
+3/8/1998,Oceania,Australia,Albert Park Circuit,Mika Hakkinen,McLaren Mercedes,1:31:45,58,1998
+3/29/1998,South America,Brazil,Autodromo José Carlos Pace,Mika Hakkinen,McLaren Mercedes,1:37:11,72,1998
+4/12/1998,South America,Argentina,Autódromo Oscar y Juan Gálvez,Michael Schumacher,Ferrari,1:48:36,72,1998
+4/26/1998,Europe,San Marino,Imola,David Coulthard,McLaren Mercedes,1:34:24,62,1998
+5/10/1998,Europe,Spain,Circuit de Barcelona Catalunya,Mika Hakkinen,McLaren Mercedes,1:33:37,65,1998
+5/24/1998,Europe,Monaco,Circuit de Monaco,Mika Hakkinen,McLaren Mercedes,1:51:23,78,1998
+6/7/1998,North America,Canada,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1:40:57,69,1998
+6/28/1998,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Ferrari,1:34:45,71,1998
+7/12/1998,Europe,Great Britain,Silverstone Circuit,Michael Schumacher,Ferrari,1:47:02,60,1998
+7/26/1998,Europe,Austria,Red Bull Ring,Mika Hakkinen,McLaren Mercedes,1:30:44,71,1998
+8/2/1998,Europe,Germany,Hockenheimring,Mika Hakkinen,McLaren Mercedes,1:20:47,45,1998
+8/16/1998,Europe,Hungary,Hungaroring,Michael Schumacher,Ferrari,1:45:25,77,1998
+8/30/1998,Europe,Belgium,Circuit de Spa Francorchamps,Damon Hill,Jordan Mugen Honda,1:43:47,44,1998
+9/13/1998,Europe,Italy,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1:17:09,53,1998
+9/27/1998,Europe,Germany,Nürburgring,Mika Hakkinen,McLaren Mercedes,1:32:14,67,1998
+11/1/1998,Asia,Japan,Suzuka International Racing Course,Mika Hakkinen,McLaren Mercedes,1:27:22,51,1998
+3/7/1999,Oceania,Australia,Albert Park Circuit,Eddie Irvine,Ferrari,1:35:01,57,1999
+4/11/1999,South America,Brazil,Autodromo José Carlos Pace,Mika Hakkinen,McLaren Mercedes,1:36:03,72,1999
+5/2/1999,Europe,San Marino,Imola,Michael Schumacher,Ferrari,1:33:44,62,1999
+5/16/1999,Europe,Monaco,Circuit de Monaco,Michael Schumacher,Ferrari,1:49:31,78,1999
+5/30/1999,Europe,Spain,Circuit de Barcelona Catalunya,Mika Hakkinen,McLaren Mercedes,1:34:13,65,1999
+6/13/1999,North America,Canada,Circuit Gilles Villeneuve,Mika Hakkinen,McLaren Mercedes,1:41:35,69,1999
+6/27/1999,Europe,France,Circuit de Nevers Magny Cours,Heinz-Harald Frentzen,Jordan Mugen Honda,1:58:24,72,1999
+7/11/1999,Europe,Great Britain,Silverstone Circuit,David Coulthard,McLaren Mercedes,1:32:30,60,1999
+7/25/1999,Europe,Austria,Red Bull Ring,Eddie Irvine,Ferrari,1:28:12,71,1999
+8/1/1999,Europe,Germany,Hockenheimring,Eddie Irvine,Ferrari,1:21:58,45,1999
+8/15/1999,Europe,Hungary,Hungaroring,Mika Hakkinen,McLaren Mercedes,1:46:23,77,1999
+8/29/1999,Europe,Belgium,Circuit de Spa Francorchamps,David Coulthard,McLaren Mercedes,1:25:43,44,1999
+9/12/1999,Europe,Italy,Autodromo Nazionale di Monza,Heinz-Harald Frentzen,Jordan Mugen Honda,1:17:02,53,1999
+9/26/1999,Europe,Germany,Nürburgring,Johnny Herbert,Stewart Ford,1:41:54,66,1999
+10/17/1999,Asia,Malaysia,Sepang International Circuit,Eddie Irvine,Ferrari,1:36:38,56,1999
+10/31/1999,Asia,Japan,Suzuka International Racing Course,Mika Hakkinen,McLaren Mercedes,1:31:18,53,1999
+3/12/2000,Oceania,Australia,Albert Park Circuit,Michael Schumacher,Ferrari,1:34:01,58,2000
+3/26/2000,South America,Brazil,Autodromo José Carlos Pace,Michael Schumacher,Ferrari,1:31:35,71,2000
+4/9/2000,Europe,San Marino,Imola,Michael Schumacher,Ferrari,1:31:39,62,2000
+4/23/2000,Europe,Great Britain,Silverstone Circuit,David Coulthard,McLaren Mercedes,1:28:50,60,2000
+5/7/2000,Europe,Spain,Circuit de Barcelona Catalunya,Mika Hakkinen,McLaren Mercedes,1:33:55,65,2000
+5/21/2000,Europe,Germany,Nürburgring,Michael Schumacher,Ferrari,1:42:00,67,2000
+6/4/2000,Europe,Monaco,Circuit de Monaco,David Coulthard,McLaren Mercedes,1:49:28,78,2000
+6/18/2000,North America,Canada,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1:41:12,69,2000
+7/2/2000,Europe,France,Circuit de Nevers Magny Cours,David Coulthard,McLaren Mercedes,1:38:05,72,2000
+7/16/2000,Europe,Austria,Red Bull Ring,Mika Hakkinen,McLaren Mercedes,1:28:15,71,2000
+7/30/2000,Europe,Germany,Hockenheimring,Rubens Barrichello,Ferrari,1:25:34,45,2000
+8/13/2000,Europe,Hungary,Hungaroring,Mika Hakkinen,McLaren Mercedes,1:45:33,77,2000
+8/27/2000,Europe,Belgium,Circuit de Spa Francorchamps,Mika Hakkinen,McLaren Mercedes,1:28:14,44,2000
+9/10/2000,Europe,Italy,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1:27:31,53,2000
+9/24/2000,North America,United States,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,1:36:30,73,2000
+10/8/2000,Asia,Japan,Suzuka International Racing Course,Michael Schumacher,Ferrari,1:29:53,53,2000
+10/22/2000,Asia,Malaysia,Sepang International Circuit,Michael Schumacher,Ferrari,1:35:54,56,2000
+3/4/2001,Oceania,Australia,Albert Park Circuit,Michael Schumacher,Ferrari,1:38:26,58,2001
+3/18/2001,Asia,Malaysia,Sepang International Circuit,Michael Schumacher,Ferrari,1:47:34,55,2001
+4/1/2001,South America,Brazil,Autodromo José Carlos Pace,David Coulthard,McLaren Mercedes,1:39:00,71,2001
+4/15/2001,Europe,San Marino,Imola,Ralf Schumacher,Williams BMW,1:30:44,62,2001
+4/29/2001,Europe,Spain,Circuit de Barcelona Catalunya,Michael Schumacher,Ferrari,1:31:03,65,2001
+5/13/2001,Europe,Austria,Red Bull Ring,David Coulthard,McLaren Mercedes,1:27:45,71,2001
+5/27/2001,Europe,Monaco,Circuit de Monaco,Michael Schumacher,Ferrari,1:47:22,78,2001
+6/10/2001,North America,Canada,Circuit Gilles Villeneuve,Ralf Schumacher,Williams BMW,1:34:31,69,2001
+6/24/2001,Europe,Germany,Nürburgring,Michael Schumacher,Ferrari,1:29:42,67,2001
+7/1/2001,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Ferrari,1:33:35,72,2001
+7/15/2001,Europe,Great Britain,Silverstone Circuit,Mika Hakkinen,McLaren Mercedes,1:25:33,60,2001
+7/29/2001,Europe,Germany,Hockenheimring,Ralf Schumacher,Williams BMW,1:18:17,45,2001
+8/19/2001,Europe,Hungary,Hungaroring,Michael Schumacher,Ferrari,1:41:49,77,2001
+9/2/2001,Europe,Belgium,Circuit de Spa Francorchamps,Michael Schumacher,Ferrari,1:08:05,36,2001
+9/16/2001,Europe,Italy,Autodromo Nazionale di Monza,Juan Pablo Montoya,Williams BMW,1:16:58,53,2001
+9/30/2001,North America,United States,Indianapolis Motor Speedway,Mika Hakkinen,McLaren Mercedes,1:32:42,73,2001
+10/14/2001,Asia,Japan,Suzuka International Racing Course,Michael Schumacher,Ferrari,1:27:33,53,2001
+3/3/2002,Oceania,Australia,Albert Park Circuit,Michael Schumacher,Ferrari,1:35:36,58,2002
+3/17/2002,Asia,Malaysia,Sepang International Circuit,Ralf Schumacher,Williams BMW,1:34:12,56,2002
+3/31/2002,South America,Brazil,Autodromo José Carlos Pace,Michael Schumacher,Ferrari,1:31:43,71,2002
+4/14/2002,Europe,San Marino,Imola,Michael Schumacher,Ferrari,1:29:10,62,2002
+4/28/2002,Europe,Spain,Circuit de Barcelona Catalunya,Michael Schumacher,Ferrari,1:30:29,65,2002
+5/12/2002,Europe,Austria,Red Bull Ring,Michael Schumacher,Ferrari,1:33:51,71,2002
+5/26/2002,Europe,Monaco,Circuit de Monaco,David Coulthard,McLaren Mercedes,1:45:39,78,2002
+6/9/2002,North America,Canada,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1:33:36,70,2002
+6/23/2002,Europe,Germany,Nürburgring,Rubens Barrichello,Ferrari,1:35:07,60,2002
+7/7/2002,Europe,Great Britain,Silverstone Circuit,Michael Schumacher,Ferrari,1:31:45,60,2002
+7/21/2002,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Ferrari,1:32:09,72,2002
+7/28/2002,Europe,Germany,Hockenheimring,Michael Schumacher,Ferrari,1:27:52,67,2002
+8/18/2002,Europe,Hungary,Hungaroring,Rubens Barrichello,Ferrari,1:41:49,77,2002
+9/1/2002,Europe,Belgium,Circuit de Spa Francorchamps,Michael Schumacher,Ferrari,1:21:20,44,2002
+9/15/2002,Europe,Italy,Autodromo Nazionale di Monza,Rubens Barrichello,Ferrari,1:16:19,53,2002
+9/29/2002,North America,United States,Indianapolis Motor Speedway,Rubens Barrichello,Ferrari,1:31:07,73,2002
+10/13/2002,Asia,Japan,Suzuka International Racing Course,Michael Schumacher,Ferrari,1:26:59,53,2002
+3/9/2003,Oceania,Australia,Albert Park Circuit,David Coulthard,McLaren Mercedes,1:34:42,58,2003
+3/23/2003,Asia,Malaysia,Sepang International Circuit,Kimi Raikkonen,McLaren Mercedes,1:32:22,56,2003
+4/6/2003,South America,Brazil,Autodromo José Carlos Pace,Giancarlo Fisichella,Jordan Ford,1:31:17,54,2003
+4/20/2003,Europe,San Marino,Imola,Michael Schumacher,Ferrari,1:28:12,62,2003
+5/4/2003,Europe,Spain,Circuit de Barcelona Catalunya,Michael Schumacher,Ferrari,1:33:46,65,2003
+5/18/2003,Europe,Austria,Red Bull Ring,Michael Schumacher,Ferrari,1:24:04,69,2003
+6/1/2003,Europe,Monaco,Circuit de Monaco,Juan Pablo Montoya,Williams BMW,1:42:19,78,2003
+6/15/2003,North America,Canada,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1:31:13,70,2003
+6/29/2003,Europe,Germany,Nürburgring,Ralf Schumacher,Williams BMW,1:34:43,60,2003
+7/6/2003,Europe,France,Circuit de Nevers Magny Cours,Ralf Schumacher,Williams BMW,1:30:49,70,2003
+7/20/2003,Europe,Great Britain,Silverstone Circuit,Rubens Barrichello,Ferrari,1:28:37,60,2003
+8/3/2003,Europe,Germany,Hockenheimring,Juan Pablo Montoya,Williams BMW,1:28:48,67,2003
+8/24/2003,Europe,Hungary,Hungaroring,Fernando Alonso,Renault,1:39:01,70,2003
+9/14/2003,Europe,Italy,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1:14:19,53,2003
+9/28/2003,North America,United States,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,1:33:35,73,2003
+10/12/2003,Asia,Japan,Suzuka International Racing Course,Rubens Barrichello,Ferrari,1:25:11,53,2003
+3/7/2004,Oceania,Australia,Albert Park Circuit,Michael Schumacher,Ferrari,1:24:15,58,2004
+3/21/2004,Asia,Malaysia,Sepang International Circuit,Michael Schumacher,Ferrari,1:31:07,56,2004
+4/4/2004,Asia,Sakhir,Bahrain International Circuit,Michael Schumacher,Ferrari,1:28:34,57,2004
+4/25/2004,Europe,San Marino,Imola,Michael Schumacher,Ferrari,1:26:19,62,2004
+5/9/2004,Europe,Spain,Circuit de Barcelona Catalunya,Michael Schumacher,Ferrari,1:27:32,66,2004
+5/23/2004,Europe,Monaco,Circuit de Monaco,Jarno Trulli,Renault,1:45:46,77,2004
+5/30/2004,Europe,Germany,Nürburgring,Michael Schumacher,Ferrari,1:32:35,60,2004
+6/13/2004,North America,Canada,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1:28:24,70,2004
+6/20/2004,North America,United States,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,1:40:29,73,2004
+7/4/2004,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Ferrari,1:30:18,70,2004
+7/11/2004,Europe,Great Britain,Silverstone Circuit,Michael Schumacher,Ferrari,1:24:42,60,2004
+7/25/2004,Europe,Germany,Hockenheimring,Michael Schumacher,Ferrari,1:23:54,66,2004
+8/15/2004,Europe,Hungary,Hungaroring,Michael Schumacher,Ferrari,1:35:26,70,2004
+8/29/2004,Europe,Belgium,Circuit de Spa Francorchamps,Kimi Raikkonen,McLaren Mercedes,1:32:35,44,2004
+9/12/2004,Europe,Italy,Autodromo Nazionale di Monza,Rubens Barrichello,Ferrari,1:15:18,53,2004
+9/26/2004,Asia,China,Shanghai International Circuit,Rubens Barrichello,Ferrari,1:29:12,56,2004
+10/10/2004,Asia,Japan,Suzuka International Racing Course,Michael Schumacher,Ferrari,1:24:26,53,2004
+10/24/2004,South America,Brazil,Autodromo José Carlos Pace,Juan Pablo Montoya,Williams BMW,1:28:01,71,2004
+3/6/2005,Oceania,Australia,Albert Park Circuit,Giancarlo Fisichella,Renault,1:24:17,57,2005
+3/20/2005,Asia,Malaysia,Sepang International Circuit,Fernando Alonso,Renault,1:31:33,56,2005
+4/3/2005,Asia,Sakhir,Bahrain International Circuit,Fernando Alonso,Renault,1:29:18,57,2005
+4/24/2005,Europe,San Marino,Imola,Fernando Alonso,Renault,1:27:41,62,2005
+5/8/2005,Europe,Spain,Circuit de Barcelona Catalunya,Kimi Raikkonen,McLaren Mercedes,1:27:16,66,2005
+5/22/2005,Europe,Monaco,Circuit de Monaco,Kimi Raikkonen,McLaren Mercedes,1:45:15,78,2005
+5/29/2005,Europe,Germany,Nürburgring,Fernando Alonso,Renault,1:31:46,59,2005
+6/12/2005,North America,Canada,Circuit Gilles Villeneuve,Kimi Raikkonen,McLaren Mercedes,1:32:09,70,2005
+6/19/2005,North America,United States,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,1:29:43,73,2005
+7/3/2005,Europe,France,Circuit de Nevers Magny Cours,Fernando Alonso,Renault,1:31:22,70,2005
+7/10/2005,Europe,Great Britain,Silverstone Circuit,Juan Pablo Montoya,McLaren Mercedes,1:24:29,60,2005
+7/24/2005,Europe,Germany,Hockenheimring,Fernando Alonso,Renault,1:26:28,67,2005
+7/31/2005,Europe,Hungary,Hungaroring,Kimi Raikkonen,McLaren Mercedes,1:37:25,70,2005
+8/21/2005,Asia,Turkiye,Istanbul Park,Kimi Raikkonen,McLaren Mercedes,1:24:34,58,2005
+9/4/2005,Europe,Italy,Autodromo Nazionale di Monza,Juan Pablo Montoya,McLaren Mercedes,1:14:28,53,2005
+9/11/2005,Europe,Belgium,Circuit de Spa Francorchamps,Kimi Raikkonen,McLaren Mercedes,1:30:01,44,2005
+9/25/2005,South America,Brazil,Autodromo José Carlos Pace,Juan Pablo Montoya,McLaren Mercedes,1:29:20,71,2005
+10/9/2005,Asia,Japan,Suzuka International Racing Course,Kimi Raikkonen,McLaren Mercedes,1:29:02,53,2005
+10/16/2005,Asia,China,Shanghai International Circuit,Fernando Alonso,Renault,1:39:53,56,2005
+3/12/2006,Asia,Sakhir,Bahrain International Circuit,Fernando Alonso,Renault,1:29:46,57,2006
+3/19/2006,Asia,Malaysia,Sepang International Circuit,Giancarlo Fisichella,Renault,1:30:40,56,2006
+4/2/2006,Oceania,Australia,Albert Park Circuit,Fernando Alonso,Renault,1:34:27,57,2006
+4/23/2006,Europe,San Marino,Imola,Michael Schumacher,Ferrari,1:31:06,62,2006
+5/7/2006,Europe,Germany,Nürburgring,Michael Schumacher,Ferrari,1:35:58,60,2006
+5/14/2006,Europe,Spain,Circuit de Barcelona Catalunya,Fernando Alonso,Renault,1:26:21,66,2006
+5/28/2006,Europe,Monaco,Circuit de Monaco,Fernando Alonso,Renault,1:43:43,78,2006
+6/11/2006,Europe,Great Britain,Silverstone Circuit,Fernando Alonso,Renault,1:25:51,60,2006
+6/25/2006,North America,Canada,Circuit Gilles Villeneuve,Fernando Alonso,Renault,1:34:37,70,2006
+7/2/2006,North America,United States,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,1:34:35,73,2006
+7/16/2006,Europe,France,Circuit de Nevers Magny Cours,Michael Schumacher,Ferrari,1:32:07,70,2006
+7/30/2006,Europe,Germany,Hockenheimring,Michael Schumacher,Ferrari,1:27:51,67,2006
+8/6/2006,Europe,Hungary,Hungaroring,Jenson Button,Honda,1:52:20,70,2006
+8/27/2006,Asia,Turkiye,Istanbul Park,Felipe Massa,Ferrari,1:28:51,58,2006
+9/10/2006,Europe,Italy,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1:14:51,53,2006
+10/1/2006,Asia,China,Shanghai International Circuit,Michael Schumacher,Ferrari,1:37:32,56,2006
+10/8/2006,Asia,Japan,Suzuka International Racing Course,Fernando Alonso,Renault,1:23:53,53,2006
+10/22/2006,South America,Brazil,Autodromo José Carlos Pace,Felipe Massa,Ferrari,1:31:53,71,2006
+3/18/2007,Oceania,Australia,Albert Park Circuit,Kimi Raikkonen,Ferrari,1:25:28,58,2007
+4/8/2007,Asia,Malaysia,Sepang International Circuit,Fernando Alonso,McLaren Mercedes,1:32:14,56,2007
+4/15/2007,Asia,Sakhir,Bahrain International Circuit,Felipe Massa,Ferrari,1:33:27,57,2007
+5/13/2007,Europe,Spain,Circuit de Barcelona Catalunya,Felipe Massa,Ferrari,1:31:36,65,2007
+5/27/2007,Europe,Monaco,Circuit de Monaco,Fernando Alonso,McLaren Mercedes,1:40:29,78,2007
+6/10/2007,North America,Canada,Circuit Gilles Villeneuve,Lewis Hamilton,McLaren Mercedes,1:44:11,70,2007
+6/17/2007,North America,United States,Indianapolis Motor Speedway,Lewis Hamilton,McLaren Mercedes,1:31:09,73,2007
+7/1/2007,Europe,France,Circuit de Nevers Magny Cours,Kimi Raikkonen,Ferrari,1:30:54,70,2007
+7/8/2007,Europe,Great Britain,Silverstone Circuit,Kimi Raikkonen,Ferrari,1:21:43,59,2007
+7/22/2007,Europe,Germany,Nürburgring,Fernando Alonso,McLaren Mercedes,2:06:26,60,2007
+8/5/2007,Europe,Hungary,Hungaroring,Lewis Hamilton,McLaren Mercedes,1:35:52,70,2007
+8/26/2007,Asia,Turkiye,Istanbul Park,Felipe Massa,Ferrari,1:26:42,58,2007
+9/9/2007,Europe,Italy,Autodromo Nazionale di Monza,Fernando Alonso,McLaren Mercedes,1:18:37,53,2007
+9/16/2007,Europe,Belgium,Circuit de Spa Francorchamps,Kimi Raikkonen,Ferrari,1:20:39,44,2007
+9/30/2007,Asia,Japan,Fuji Speedway,Lewis Hamilton,McLaren Mercedes,2:00:34,67,2007
+10/7/2007,Asia,China,Shanghai International Circuit,Kimi Raikkonen,Ferrari,1:37:58,56,2007
+10/21/2007,South America,Brazil,Autodromo José Carlos Pace,Kimi Raikkonen,Ferrari,1:28:15,71,2007
+3/16/2008,Oceania,Australia,Albert Park Circuit,Lewis Hamilton,McLaren Mercedes,1:34:50,58,2008
+3/23/2008,Asia,Malaysia,Sepang International Circuit,Kimi Raikkonen,Ferrari,1:31:18,56,2008
+4/6/2008,Asia,Sakhir,Bahrain International Circuit,Felipe Massa,Ferrari,1:31:06,57,2008
+4/27/2008,Europe,Spain,Circuit de Barcelona Catalunya,Kimi Raikkonen,Ferrari,1:38:19,66,2008
+5/11/2008,Asia,Turkiye,Istanbul Park,Felipe Massa,Ferrari,1:26:49,58,2008
+5/25/2008,Europe,Monaco,Circuit de Monaco,Lewis Hamilton,McLaren Mercedes,2:00:42,76,2008
+6/8/2008,North America,Canada,Circuit Gilles Villeneuve,Robert Kubica,Sauber BMW,1:36:24,70,2008
+6/22/2008,Europe,France,Circuit de Nevers Magny Cours,Felipe Massa,Ferrari,1:31:50,70,2008
+7/6/2008,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,McLaren Mercedes,1:39:09,60,2008
+7/20/2008,Europe,Germany,Hockenheimring,Lewis Hamilton,McLaren Mercedes,1:31:20,67,2008
+8/3/2008,Europe,Hungary,Hungaroring,Heikki Kovalainen,McLaren Mercedes,1:37:27,70,2008
+8/24/2008,Europe,Spain,Circuit de Barcelona Catalunya,Felipe Massa,Ferrari,1:35:32,57,2008
+9/7/2008,Europe,Belgium,Circuit de Spa Francorchamps,Felipe Massa,Ferrari,1:22:59,44,2008
+9/14/2008,Europe,Italy,Autodromo Nazionale di Monza,Sebastian Vettel,STR Ferrari,1:26:47,53,2008
+9/28/2008,Asia,Singapore,Marina Bay Street Circuit,Fernando Alonso,Renault,1:57:16,61,2008
+10/12/2008,Asia,Japan,Fuji Speedway,Fernando Alonso,Renault,1:30:21,67,2008
+10/19/2008,Asia,China,Shanghai International Circuit,Lewis Hamilton,McLaren Mercedes,1:31:57,56,2008
+11/2/2008,South America,Brazil,Autodromo José Carlos Pace,Felipe Massa,Ferrari,1:34:11,71,2008
+3/29/2009,Oceania,Australia,Albert Park Circuit,Jenson Button,Brawn Mercedes,1:34:15,58,2009
+4/5/2009,Asia,Malaysia,Sepang International Circuit,Jenson Button,Brawn Mercedes,55:30:00,31,2009
+4/19/2009,Asia,China,Shanghai International Circuit,Sebastian Vettel,RBR Renault,1:57:43,56,2009
+4/26/2009,Asia,Sakhir,Bahrain International Circuit,Jenson Button,Brawn Mercedes,1:31:48,57,2009
+5/10/2009,Europe,Spain,Circuit de Barcelona Catalunya,Jenson Button,Brawn Mercedes,1:37:19,66,2009
+5/24/2009,Europe,Monaco,Circuit de Monaco,Jenson Button,Brawn Mercedes,1:40:44,78,2009
+6/7/2009,Asia,Turkiye,Istanbul Park,Jenson Button,Brawn Mercedes,1:26:24,58,2009
+6/21/2009,Europe,Great Britain,Silverstone Circuit,Sebastian Vettel,RBR Renault,1:22:49,60,2009
+7/12/2009,Europe,Germany,Nürburgring,Mark Webber,RBR Renault,1:36:43,60,2009
+7/26/2009,Europe,Hungary,Hungaroring,Lewis Hamilton,McLaren Mercedes,1:38:23,70,2009
+8/23/2009,Europe,Spain,Valencia Street Circuit,Rubens Barrichello,Brawn Mercedes,1:35:51,57,2009
+8/30/2009,Europe,Belgium,Circuit de Spa Francorchamps,Kimi Raikkonen,Ferrari,1:23:50,44,2009
+9/13/2009,Europe,Italy,Autodromo Nazionale di Monza,Rubens Barrichello,Brawn Mercedes,1:16:21,53,2009
+9/27/2009,Asia,Singapore,Marina Bay Street Circuit,Lewis Hamilton,McLaren Mercedes,1:56:06,61,2009
+10/4/2009,Asia,Japan,Suzuka International Racing Course,Sebastian Vettel,RBR Renault,1:28:20,53,2009
+10/18/2009,South America,Brazil,Autodromo José Carlos Pace,Mark Webber,RBR Renault,1:32:23,71,2009
+11/1/2009,Asia,Abu Dhabi,Yas Marina Circuit,Sebastian Vettel,RBR Renault,1:34:03,55,2009
+3/14/2010,Asia,Sakhir,Bahrain International Circuit,Fernando Alonso,Ferrari,1:39:20,49,2010
+3/28/2010,Oceania,Australia,Albert Park Circuit,Jenson Button,McLaren Mercedes,1:33:36,58,2010
+4/4/2010,Asia,Malaysia,Sepang International Circuit,Sebastian Vettel,RBR Renault,1:33:48,56,2010
+4/18/2010,Asia,China,Shanghai International Circuit,Jenson Button,McLaren Mercedes,1:46:42,56,2010
+5/9/2010,Europe,Spain,Circuit de Barcelona Catalunya,Mark Webber,RBR Renault,1:35:44,66,2010
+5/16/2010,Europe,Monaco,Circuit de Monaco,Mark Webber,RBR Renault,1:50:13,78,2010
+5/30/2010,Asia,Turkiye,Istanbul Park,Lewis Hamilton,McLaren Mercedes,1:28:47,58,2010
+6/13/2010,North America,Canada,Circuit Gilles Villeneuve,Lewis Hamilton,McLaren Mercedes,1:33:53,70,2010
+6/27/2010,Europe,Spain,Valencia Street Circuit,Sebastian Vettel,RBR Renault,1:40:29,57,2010
+7/11/2010,Europe,Great Britain,Silverstone Circuit,Mark Webber,RBR Renault,1:24:38,52,2010
+7/25/2010,Europe,Germany,Hockenheimring,Fernando Alonso,Ferrari,1:27:38,67,2010
+8/1/2010,Europe,Hungary,Hungaroring,Mark Webber,RBR Renault,1:41:05,70,2010
+8/29/2010,Europe,Belgium,Circuit de Spa Francorchamps,Lewis Hamilton,McLaren Mercedes,1:29:04,44,2010
+9/12/2010,Europe,Italy,Autodromo Nazionale di Monza,Fernando Alonso,Ferrari,1:16:24,53,2010
+9/26/2010,Asia,Singapore,Marina Bay Street Circuit,Fernando Alonso,Ferrari,1:57:53,61,2010
+10/10/2010,Asia,Japan,Suzuka International Racing Course,Sebastian Vettel,RBR Renault,1:30:27,53,2010
+10/24/2010,Asia,South Korea,Korea International Circuit,Fernando Alonso,Ferrari,2:48:20,55,2010
+11/7/2010,South America,Brazil,Autodromo José Carlos Pace,Sebastian Vettel,RBR Renault,1:33:11,71,2010
+11/14/2010,Asia,Abu Dhabi,Yas Marina Circuit,Sebastian Vettel,RBR Renault,1:39:36,55,2010
+3/27/2011,Oceania,Australia,Albert Park Circuit,Sebastian Vettel,Red Bull Racing Renault,1:29:30,58,2011
+4/10/2011,Asia,Malaysia,Sepang International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:37:39,56,2011
+4/17/2011,Asia,China,Shanghai International Circuit,Lewis Hamilton,McLaren Mercedes,1:36:58,56,2011
+5/8/2011,Asia,Turkiye,Istanbul Park,Sebastian Vettel,Red Bull Racing Renault,1:30:17,58,2011
+5/22/2011,Europe,Spain,Circuit de Barcelona Catalunya,Sebastian Vettel,Red Bull Racing Renault,1:39:03,66,2011
+5/29/2011,Europe,Monaco,Circuit de Monaco,Sebastian Vettel,Red Bull Racing Renault,2:09:38,78,2011
+6/12/2011,North America,Canada,Circuit Gilles Villeneuve,Jenson Button,McLaren Mercedes,4:04:39,70,2011
+6/26/2011,Europe,Spain,Valencia Street Circuit,Sebastian Vettel,Red Bull Racing Renault,1:39:36,57,2011
+7/10/2011,Europe,Great Britain,Silverstone Circuit,Fernando Alonso,Ferrari,1:28:41,52,2011
+7/24/2011,Europe,Germany,Nürburgring,Lewis Hamilton,McLaren Mercedes,1:37:30,60,2011
+7/31/2011,Europe,Hungary,Hungaroring,Jenson Button,McLaren Mercedes,1:46:42,70,2011
+8/28/2011,Europe,Belgium,Circuit de Spa Francorchamps,Sebastian Vettel,Red Bull Racing Renault,1:26:44,44,2011
+9/11/2011,Europe,Italy,Autodromo Nazionale di Monza,Sebastian Vettel,Red Bull Racing Renault,1:20:46,53,2011
+9/25/2011,Asia,Singapore,Marina Bay Street Circuit,Sebastian Vettel,Red Bull Racing Renault,1:59:06,61,2011
+10/9/2011,Asia,Japan,Suzuka International Racing Course,Jenson Button,McLaren Mercedes,1:30:53,53,2011
+10/16/2011,Asia,South Korea,Korea International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:38:01,55,2011
+10/30/2011,Asia,India,Buddh International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:30:35,60,2011
+11/13/2011,Asia,Abu Dhabi,Yas Marina Circuit,Lewis Hamilton,McLaren Mercedes,1:37:11,55,2011
+11/27/2011,South America,Brazil,Autodromo José Carlos Pace,Mark Webber,Red Bull Racing Renault,1:32:17,71,2011
+3/18/2012,Oceania,Australia,Albert Park Circuit,Jenson Button,McLaren Mercedes,1:34:09,58,2012
+3/25/2012,Asia,Malaysia,Sepang International Circuit,Fernando Alonso,Ferrari,2:44:51,56,2012
+4/15/2012,Asia,China,Shanghai International Circuit,Nico Rosberg,Mercedes,1:36:26,56,2012
+4/22/2012,Asia,Sakhir,Bahrain International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:35:10,57,2012
+5/13/2012,Europe,Spain,Valencia Street Circuit,Pastor Maldonado,Williams Renault,1:39:09,66,2012
+5/27/2012,Europe,Monaco,Circuit de Monaco,Mark Webber,Red Bull Racing Renault,1:46:06,78,2012
+6/10/2012,North America,Canada,Circuit Gilles Villeneuve,Lewis Hamilton,McLaren Mercedes,1:32:29,70,2012
+6/24/2012,Europe,Spain,Valencia Street Circuit,Fernando Alonso,Ferrari,1:44:16,57,2012
+7/8/2012,Europe,Great Britain,Silverstone Circuit,Mark Webber,Red Bull Racing Renault,1:25:11,52,2012
+7/22/2012,Europe,Germany,Hockenheimring,Fernando Alonso,Ferrari,1:31:05,67,2012
+7/29/2012,Europe,Hungary,Hungaroring,Lewis Hamilton,McLaren Mercedes,1:41:05,69,2012
+9/2/2012,Europe,Belgium,Circuit de Spa Francorchamps,Jenson Button,McLaren Mercedes,1:29:08,44,2012
+9/9/2012,Europe,Italy,Autodromo Nazionale di Monza,Lewis Hamilton,McLaren Mercedes,1:19:41,53,2012
+9/23/2012,Asia,Singapore,Marina Bay Street Circuit,Sebastian Vettel,Red Bull Racing Renault,2:00:26,59,2012
+10/7/2012,Asia,Japan,Suzuka International Racing Course,Sebastian Vettel,Red Bull Racing Renault,1:28:56,53,2012
+10/14/2012,Asia,South Korea,Korea International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:36:28,55,2012
+10/28/2012,Asia,India,Buddh International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:31:10,60,2012
+11/4/2012,Asia,Abu Dhabi,Yas Marina Circuit,Kimi Raikkonen,Lotus Renault,1:45:58,55,2012
+11/18/2012,North America,United States,Circuit of the Americas,Lewis Hamilton,McLaren Mercedes,1:35:55,56,2012
+11/25/2012,South America,Brazil,Autodromo José Carlos Pace,Jenson Button,McLaren Mercedes,1:45:22,71,2012
+3/17/2013,Oceania,Australia,Albert Park Circuit,Kimi Raikkonen,Lotus Renault,1:30:03,58,2013
+3/24/2013,Asia,Malaysia,Sepang International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:38:56,56,2013
+4/14/2013,Asia,China,Shanghai International Circuit,Fernando Alonso,Ferrari,1:36:26,56,2013
+4/21/2013,Asia,Sakhir,Bahrain International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:36:00,57,2013
+5/12/2013,Europe,Spain,Circuit de Barcelona Catalunya,Fernando Alonso,Ferrari,1:39:16,66,2013
+5/26/2013,Europe,Monaco,Circuit de Monaco,Nico Rosberg,Mercedes,2:17:52,78,2013
+6/9/2013,North America,Canada,Circuit Gilles Villeneuve,Sebastian Vettel,Red Bull Racing Renault,1:32:09,70,2013
+6/30/2013,Europe,Great Britain,Silverstone Circuit,Nico Rosberg,Mercedes,1:32:59,52,2013
+7/7/2013,Europe,Germany,Nürburgring,Sebastian Vettel,Red Bull Racing Renault,1:41:14,60,2013
+7/28/2013,Europe,Hungary,Hungaroring,Lewis Hamilton,Mercedes,1:42:29,70,2013
+8/25/2013,Europe,Belgium,Circuit de Spa Francorchamps,Sebastian Vettel,Red Bull Racing Renault,1:23:42,44,2013
+9/8/2013,Europe,Italy,Autodromo Nazionale di Monza,Sebastian Vettel,Red Bull Racing Renault,1:18:33,53,2013
+9/22/2013,Asia,Singapore,Marina Bay Street Circuit,Sebastian Vettel,Red Bull Racing Renault,1:59:13,61,2013
+10/6/2013,Asia,South Korea,Korea International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:43:13,55,2013
+10/13/2013,Asia,Japan,Suzuka International Racing Course,Sebastian Vettel,Red Bull Racing Renault,1:26:49,53,2013
+10/27/2013,Asia,India,Buddh International Circuit,Sebastian Vettel,Red Bull Racing Renault,1:31:12,60,2013
+11/3/2013,Asia,Abu Dhabi,Yas Marina Circuit,Sebastian Vettel,Red Bull Racing Renault,1:38:06,55,2013
+11/17/2013,North America,United States,Circuit of the Americas,Sebastian Vettel,Red Bull Racing Renault,1:39:17,56,2013
+11/24/2013,South America,Brazil,Autodromo José Carlos Pace,Sebastian Vettel,Red Bull Racing Renault,1:32:36,71,2013
+3/16/2014,Oceania,Australia,Albert Park Circuit,Nico Rosberg,Mercedes,1:32:58,57,2014
+3/30/2014,Asia,Malaysia,Sepang International Circuit,Lewis Hamilton,Mercedes,1:40:25,56,2014
+4/6/2014,Asia,Sakhir,Bahrain International Circuit,Lewis Hamilton,Mercedes,1:39:42,57,2014
+4/20/2014,Asia,China,Shanghai International Circuit,Lewis Hamilton,Mercedes,1:33:28,54,2014
+5/11/2014,Europe,Spain,Circuit de Barcelona Catalunya,Lewis Hamilton,Mercedes,1:41:05,66,2014
+5/25/2014,Europe,Monaco,Circuit de Monaco,Nico Rosberg,Mercedes,1:49:27,78,2014
+6/8/2014,North America,Canada,Circuit Gilles Villeneuve,Daniel Ricciardo,Red Bull Racing Renault,1:39:12,70,2014
+6/22/2014,Europe,Austria,Red Bull Ring,Nico Rosberg,Mercedes,1:27:54,71,2014
+7/6/2014,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,2:26:52,52,2014
+7/20/2014,Europe,Germany,Hockenheimring,Nico Rosberg,Mercedes,1:33:42,67,2014
+7/27/2014,Europe,Hungary,Hungaroring,Daniel Ricciardo,Red Bull Racing Renault,1:53:05,70,2014
+8/24/2014,Europe,Belgium,Circuit de Spa Francorchamps,Daniel Ricciardo,Red Bull Racing Renault,1:24:36,44,2014
+9/7/2014,Europe,Italy,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,1:19:10,53,2014
+9/21/2014,Asia,Singapore,Marina Bay Street Circuit,Lewis Hamilton,Mercedes,2:00:04,60,2014
+10/5/2014,Asia,Japan,Suzuka International Racing Course,Lewis Hamilton,Mercedes,1:51:43,44,2014
+10/21/2014,Europe,Russia,Sochi Autodrom,Lewis Hamilton,Mercedes,1:31:50,53,2014
+11/2/2014,North America,United States,Circuit of the Americas,Lewis Hamilton,Mercedes,1:40:04,56,2014
+11/9/2014,South America,Brazil,Autodromo José Carlos Pace,Nico Rosberg,Mercedes,1:30:02,71,2014
+11/23/2014,Asia,Abu Dhabi,Yas Marina Circuit,Lewis Hamilton,Mercedes,1:39:02,55,2014
+3/15/2015,Oceania,Australia,Albert Park Circuit,Lewis Hamilton,Mercedes,1:31:54,58,2015
+3/29/2015,Asia,Malaysia,Sepang International Circuit,Sebastian Vettel,Ferrari,1:41:05,56,2015
+4/12/2015,Asia,China,Shanghai International Circuit,Lewis Hamilton,Mercedes,1:39:42,56,2015
+4/19/2015,Asia,Sakhir,Bahrain International Circuit,Lewis Hamilton,Mercedes,1:35:05,57,2015
+5/10/2015,Europe,Spain,Circuit de Barcelona Catalunya,Nico Rosberg,Mercedes,1:41:12,66,2015
+5/24/2015,Europe,Monaco,Circuit de Monaco,Nico Rosberg,Mercedes,1:49:18,78,2015
+6/7/2015,North America,Canada,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,1:31:53,70,2015
+6/21/2015,Europe,Austria,Red Bull Ring,Nico Rosberg,Mercedes,1:30:16,71,2015
+7/5/2015,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,1:31:27,52,2015
+7/26/2015,Europe,Hungary,Hungaroring,Sebastian Vettel,Ferrari,1:46:09,69,2015
+8/23/2015,Europe,Belgium,Circuit de Spa Francorchamps,Lewis Hamilton,Mercedes,1:23:40,43,2015
+9/6/2015,Europe,Italy,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,1:18:00,53,2015
+9/20/2015,Asia,Singapore,Marina Bay Street Circuit,Sebastian Vettel,Ferrari,2:01:22,61,2015
+9/27/2015,Asia,Japan,Suzuka International Racing Course,Lewis Hamilton,Mercedes,1:28:06,53,2015
+10/11/2015,Europe,Russia,Sochi Autodrom,Lewis Hamilton,Mercedes,1:37:11,53,2015
+10/25/2015,North America,United States,Circuit of the Americas,Lewis Hamilton,Mercedes,1:50:52,56,2015
+11/1/2015,North America,Mexico,Autódromo Hermanos Rodríguez,Nico Rosberg,Mercedes,1:42:35,71,2015
+11/15/2015,South America,Brazil,Autodromo José Carlos Pace,Nico Rosberg,Mercedes,1:31:09,71,2015
+11/29/2015,Asia,Abu Dhabi,Yas Marina Circuit,Nico Rosberg,Mercedes,1:38:30,55,2015
+3/20/2016,Oceania,Australia,Albert Park Circuit,Nico Rosberg,Mercedes,1:48:15,57,2016
+4/3/2016,Asia,Sakhir,Bahrain International Circuit,Nico Rosberg,Mercedes,1:33:34,57,2016
+4/17/2016,Asia,China,Shanghai International Circuit,Nico Rosberg,Mercedes,1:38:53,56,2016
+5/1/2016,Europe,Russia,Sochi Autodrom,Nico Rosberg,Mercedes,1:32:41,53,2016
+5/15/2016,Europe,Spain,Circuit de Barcelona Catalunya,Max Verstappen,Red Bull Racing TAG Heuer,1:41:40,66,2016
+5/29/2016,Europe,Monaco,Circuit de Monaco,Lewis Hamilton,Mercedes,1:59:29,78,2016
+6/12/2016,North America,Canada,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,1:31:05,70,2016
+6/19/2016,Asia,Azerbaijan,Baku City Circuit,Nico Rosberg,Mercedes,1:32:52,51,2016
+7/3/2016,Europe,Austria,Red Bull Ring,Lewis Hamilton,Mercedes,1:27:38,71,2016
+7/10/2016,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,1:34:55,52,2016
+7/24/2016,Europe,Hungary,Hungaroring,Lewis Hamilton,Mercedes,1:40:30,70,2016
+7/31/2016,Europe,Germany,Hockenheimring,Lewis Hamilton,Mercedes,1:30:44,67,2016
+8/28/2016,Europe,Belgium,Circuit de Spa Francorchamps,Nico Rosberg,Mercedes,1:44:51,44,2016
+9/4/2016,Europe,Italy,Autodromo Nazionale di Monza,Nico Rosberg,Mercedes,1:17:28,53,2016
+9/18/2016,Asia,Singapore,Marina Bay Street Circuit,Nico Rosberg,Mercedes,1:55:48,61,2016
+10/2/2016,Asia,Malaysia,Sepang International Circuit,Daniel Ricciardo,Red Bull Racing TAG Heuer,1:37:12,56,2016
+10/9/2016,Asia,Japan,Suzuka International Racing Course,Nico Rosberg,Mercedes,1:26:43,53,2016
+10/23/2016,North America,United States,Circuit of the Americas,Lewis Hamilton,Mercedes,1:38:12,56,2016
+10/30/2016,North America,Mexico,Autódromo Hermanos Rodríguez,Lewis Hamilton,Mercedes,1:40:31,71,2016
+11/13/2016,South America,Brazil,Autodromo José Carlos Pace,Lewis Hamilton,Mercedes,3:01:01,71,2016
+11/27/2016,Asia,Abu Dhabi,Yas Marina Circuit,Lewis Hamilton,Mercedes,1:38:04,55,2016
+3/26/2017,Oceania,Australia,Albert Park Circuit,Sebastian Vettel,Ferrari,1:24:11,57,2017
+4/9/2017,Asia,China,Shanghai International Circuit,Lewis Hamilton,Mercedes,1:37:36,56,2017
+4/16/2017,Asia,Sakhir,Bahrain International Circuit,Sebastian Vettel,Ferrari,1:33:53,57,2017
+4/30/2017,Europe,Russia,Sochi Autodrom,Valtteri Bottas,Mercedes,1:28:08,52,2017
+5/14/2017,Europe,Spain,Circuit de Barcelona Catalunya,Lewis Hamilton,Mercedes,1:35:56,66,2017
+5/28/2017,Europe,Monaco,Circuit de Monaco,Sebastian Vettel,Ferrari,1:44:44,78,2017
+6/11/2017,North America,Canada,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,1:33:05,70,2017
+6/25/2017,Asia,Azerbaijan,Baku City Circuit,Daniel Ricciardo,Red Bull Racing TAG Heuer,2:03:55,51,2017
+7/9/2017,Europe,Austria,Red Bull Ring,Valtteri Bottas,Mercedes,1:21:48,71,2017
+7/16/2017,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,1:21:27,51,2017
+7/30/2017,Europe,Hungary,Hungaroring,Sebastian Vettel,Ferrari,1:39:46,70,2017
+8/27/2017,Europe,Belgium,Circuit de Spa Francorchamps,Lewis Hamilton,Mercedes,1:24:42,44,2017
+9/3/2017,Europe,Italy,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,1:15:32,53,2017
+9/17/2017,Asia,Singapore,Marina Bay Street Circuit,Lewis Hamilton,Mercedes,2:03:23,58,2017
+10/1/2017,Asia,Malaysia,Sepang International Circuit,Max Verstappen,Red Bull Racing TAG Heuer,1:30:01,56,2017
+10/8/2017,Asia,Japan,Suzuka International Racing Course,Lewis Hamilton,Mercedes,1:27:31,53,2017
+10/22/2017,North America,United States,Circuit of the Americas,Lewis Hamilton,Mercedes,1:33:50,56,2017
+10/29/2017,North America,Mexico,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull Racing TAG Heuer,1:36:26,71,2017
+11/12/2017,South America,Brazil,Autodromo José Carlos Pace,Sebastian Vettel,Ferrari,1:31:26,71,2017
+11/26/2017,Asia,Abu Dhabi,Yas Marina Circuit,Valtteri Bottas,Mercedes,1:34:14,55,2017
+3/25/2018,Oceania,Australia,Albert Park Circuit,Sebastian Vettel,Ferrari,1:29:33,58,2018
+4/8/2018,Asia,Sakhir,Bahrain International Circuit,Sebastian Vettel,Ferrari,1:32:01,57,2018
+4/15/2018,Asia,China,Shanghai International Circuit,Daniel Ricciardo,Red Bull Racing TAG Heuer,1:35:36,56,2018
+4/29/2018,Asia,Azerbaijan,Baku City Circuit,Lewis Hamilton,Mercedes,1:43:44,51,2018
+5/13/2018,Europe,Spain,Circuit de Barcelona Catalunya,Lewis Hamilton,Mercedes,1:35:29,66,2018
+5/27/2018,Europe,Monaco,Circuit de Monaco,Daniel Ricciardo,Red Bull Racing TAG Heuer,1:42:54,78,2018
+6/10/2018,North America,Canada,Circuit Gilles Villeneuve,Sebastian Vettel,Ferrari,1:28:31,68,2018
+6/24/2018,Europe,France,Circuit Paul Ricard,Lewis Hamilton,Mercedes,1:30:11,53,2018
+7/1/2018,Europe,Austria,Red Bull Ring,Max Verstappen,Red Bull Racing TAG Heuer,1:21:56,71,2018
+7/8/2018,Europe,Great Britain,Silverstone Circuit,Sebastian Vettel,Ferrari,1:27:29,52,2018
+7/22/2018,Europe,Germany,Hockenheimring,Lewis Hamilton,Mercedes,1:32:29,67,2018
+7/29/2018,Europe,Hungary,Hungaroring,Lewis Hamilton,Mercedes,1:37:16,70,2018
+8/26/2018,Europe,Belgium,Circuit de Spa Francorchamps,Sebastian Vettel,Ferrari,1:23:34,44,2018
+9/2/2018,Europe,Italy,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,1:16:54,53,2018
+9/16/2018,Asia,Singapore,Marina Bay Street Circuit,Lewis Hamilton,Mercedes,1:51:11,61,2018
+9/30/2018,Europe,Russia,Sochi Autodrom,Lewis Hamilton,Mercedes,1:27:25,53,2018
+10/7/2018,Asia,Japan,Suzuka International Racing Course,Lewis Hamilton,Mercedes,1:27:17,53,2018
+10/21/2018,North America,United States,Circuit of the Americas,Kimi Raikkonen,Ferrari,1:34:18,56,2018
+10/28/2018,North America,Mexico,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull Racing TAG Heuer,1:38:28,71,2018
+11/11/2018,South America,Brazil,Autodromo José Carlos Pace,Lewis Hamilton,Mercedes,1:27:09,71,2018
+11/25/2018,Asia,Abu Dhabi,Yas Marina Circuit,Lewis Hamilton,Mercedes,1:39:40,55,2018
+3/17/2019,Oceania,Australia,Albert Park Circuit,Valtteri Bottas,Mercedes,1:25:27,58,2019
+3/31/2019,Asia,Sakhir,Bahrain International Circuit,Lewis Hamilton,Mercedes,1:34:21,57,2019
+4/14/2019,Asia,China,Shanghai International Circuit,Lewis Hamilton,Mercedes,1:32:06,56,2019
+4/28/2019,Asia,Azerbaijan,Baku City Circuit,Valtteri Bottas,Mercedes,1:31:52,51,2019
+5/12/2019,Europe,Spain,Circuit de Barcelona Catalunya,Lewis Hamilton,Mercedes,1:35:50,66,2019
+5/26/2019,Europe,Monaco,Circuit de Monaco,Lewis Hamilton,Mercedes,1:43:28,78,2019
+6/9/2019,North America,Canada,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,1:29:07,70,2019
+6/23/2019,Europe,France,Circuit Paul Ricard,Lewis Hamilton,Mercedes,1:24:31,53,2019
+6/30/2019,Europe,Austria,Red Bull Ring,Max Verstappen,Red Bull Racing Honda,1:22:01,71,2019
+7/14/2019,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,1:21:08,52,2019
+7/28/2019,Europe,Germany,Hockenheimring,Max Verstappen,Red Bull Racing Honda,1:44:31,64,2019
+8/4/2019,Europe,Hungary,Hungaroring,Lewis Hamilton,Mercedes,1:35:03,70,2019
+9/1/2019,Europe,Belgium,Circuit de Spa Francorchamps,Charles Leclerc,Ferrari,1:23:45,44,2019
+9/8/2019,Europe,Italy,Autodromo Nazionale di Monza,Charles Leclerc,Ferrari,1:15:26,53,2019
+9/22/2019,Asia,Singapore,Marina Bay Street Circuit,Sebastian Vettel,Ferrari,1:58:33,61,2019
+9/29/2019,Europe,Russia,Sochi Autodrom,Lewis Hamilton,Mercedes,1:33:38,53,2019
+10/13/2019,Asia,Japan,Suzuka International Racing Course,Valtteri Bottas,Mercedes,1:21:46,52,2019
+10/27/2019,North America,Mexico,Autódromo Hermanos Rodríguez,Lewis Hamilton,Mercedes,1:36:48,71,2019
+11/3/2019,North America,United States,Circuit of the Americas,Valtteri Bottas,Mercedes,1:33:55,56,2019
+11/17/2019,South America,Brazil,Autodromo José Carlos Pace,Max Verstappen,Red Bull Racing Honda,1:33:14,71,2019
+12/1/2019,Asia,Abu Dhabi,Yas Marina Circuit,Lewis Hamilton,Mercedes,1:34:05,55,2019
+7/5/2020,Europe,Austria,Red Bull Ring,Valtteri Bottas,Mercedes,1:30:55,71,2020
+7/12/2020,Europe,Styria,Red Bull Ring,Lewis Hamilton,Mercedes,1:22:50,71,2020
+7/19/2020,Europe,Hungary,Hungaroring,Lewis Hamilton,Mercedes,1:36:12,70,2020
+8/2/2020,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,1:28:01,52,2020
+8/9/2020,Europe,Great Britain,Silverstone Circuit,Max Verstappen,Red Bull Racing Honda,1:19:41,52,2020
+8/16/2020,Europe,Spain,Circuit de Barcelona Catalunya,Lewis Hamilton,Mercedes,1:31:45,66,2020
+8/30/2020,Europe,Belgium,Circuit de Spa Francorchamps,Lewis Hamilton,Mercedes,1:24:08,44,2020
+9/6/2020,Europe,Italy,Autodromo Nazionale di Monza,Pierre Gasly,AlphaTauri Honda,1:47:06,53,2020
+9/13/2020,Europe,Italy,Autodromo Internazionale del Mugello,Lewis Hamilton,Mercedes,2:19:35,59,2020
+9/27/2020,Europe,Russia,Sochi Autodrom,Valtteri Bottas,Mercedes,1:34:00,53,2020
+10/11/2020,Europe,Germany,Nürburgring,Lewis Hamilton,Mercedes,1:35:49,60,2020
+10/25/2020,Europe,Portugal,Algarve International Circuit,Lewis Hamilton,Mercedes,1:29:56,66,2020
+11/1/2020,Europe,Italy,Autodromo Internazionale Enzo e Dino Ferrari,Lewis Hamilton,Mercedes,1:28:32,63,2020
+11/15/2020,Asia,Turkiye,Istanbul Park,Lewis Hamilton,Mercedes,1:42:19,58,2020
+11/29/2020,Asia,Sakhir,Bahrain International Circuit,Lewis Hamilton,Mercedes,2:59:47,57,2020
+12/6/2020,Asia,Sakhir,Bahrain International Circuit,Sergio Perez,Racing Point BWT Mercedes,1:31:15,87,2020
+12/13/2020,Asia,Abu Dhabi,Yas Marina Circuit,Max Verstappen,Red Bull Racing Honda,1:36:28,55,2020
+3/28/2021,Asia,Sakhir,Bahrain International Circuit,Lewis Hamilton,Mercedes,1:32:03,56,2021
+4/18/2021,Europe,Italy,Autodromo Nazionale di Monza,Max Verstappen,Red Bull Racing Honda,2:02:34,63,2021
+5/2/2021,Europe,Portugal,Algarve International Circuit,Lewis Hamilton,Mercedes,1:34:31,66,2021
+5/9/2021,Europe,Spain,Circuit de Barcelona Catalunya,Lewis Hamilton,Mercedes,1:33:07,66,2021
+5/23/2021,Europe,Monaco,Circuit de Monaco,Max Verstappen,Red Bull Racing Honda,1:38:56,78,2021
+6/6/2021,Asia,Azerbaijan,Baku City Circuit,Sergio Perez,Red Bull Racing Honda,2:13:36,51,2021
+6/20/2021,Europe,France,Circuit Paul Ricard,Max Verstappen,Red Bull Racing Honda,1:27:25,53,2021
+6/27/2021,Europe,Styria,Red Bull Ring,Max Verstappen,Red Bull Racing Honda,1:22:18,71,2021
+7/4/2021,Europe,Austria,Red Bull Ring,Max Verstappen,Red Bull Racing Honda,1:23:54,71,2021
+7/18/2021,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,1:58:23,52,2021
+8/1/2021,Europe,Hungary,Hungaroring,Esteban Ocon,Alpine Renault,2:04:43,70,2021
+8/29/2021,Europe,Belgium,Circuit de Spa Francorchamps,Max Verstappen,Red Bull Racing Honda,3:27,1,2021
+9/5/2021,Europe,Netherlands,Circuit Zandvoort,Max Verstappen,Red Bull Racing Honda,1:30:05,72,2021
+9/12/2021,Europe,Italy,Autodromo Nazionale di Monza,Daniel Ricciardo,McLaren Mercedes,1:21:54,53,2021
+9/26/2021,Europe,Russia,Sochi Autodrom,Lewis Hamilton,Mercedes,1:30:41,53,2021
+10/10/2021,Asia,Turkiye,Istanbul Park,Valtteri Bottas,Mercedes,1:31:04,58,2021
+10/24/2021,North America,United States,Circuit of the Americas,Max Verstappen,Red Bull Racing Honda,1:34:36,56,2021
+11/7/2021,North America,Mexico,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull Racing Honda,1:38:39,71,2021
+11/14/2021,South America,Brazil,Autodromo José Carlos Pace,Lewis Hamilton,Mercedes,1:32:22,71,2021
+11/21/2021,Asia,Qatar,Lusail International Circuit,Lewis Hamilton,Mercedes,1:24:28,57,2021
+12/5/2021,Asia,Saudi Arabia,Jeddah Corniche Circuit,Lewis Hamilton,Mercedes,2:06:15,50,2021
+12/12/2021,Asia,Abu Dhabi,Yas Marina Circuit,Max Verstappen,Red Bull Racing Honda,1:30:17,58,2021
+3/20/2022,Asia,Sakhir,Bahrain International Circuit,Charles Leclerc,Ferrari,1:37:33,57,2022
+3/27/2022,Asia,Saudi Arabia,Jeddah Corniche Circuit,Max Verstappen,Red Bull Racing RBPT,1:24:19,50,2022
+4/10/2022,Oceania,Australia,Albert Park Circuit,Charles Leclerc,Ferrari,1:27:46,58,2022
+4/24/2022,Europe,Italy,Autodromo Internazionale Enzo e Dino Ferrari,Max Verstappen,Red Bull Racing RBPT,1:32:07,63,2022
+5/8/2022,North America,United States,Miami International Autodrome,Max Verstappen,Red Bull Racing RBPT,1:34:24,57,2022
+5/22/2022,Europe,Spain,Circuit de Barcelona Catalunya,Max Verstappen,Red Bull Racing RBPT,1:37:20,66,2022
+5/29/2022,Europe,Monaco,Circuit de Monaco,Sergio Perez,Red Bull Racing RBPT,1:56:30,64,2022
+6/12/2022,Asia,Azerbaijan,Baku City Circuit,Max Verstappen,Red Bull Racing RBPT,1:34:05,51,2022
+6/19/2022,North America,Canada,Circuit Gilles Villeneuve,Max Verstappen,Red Bull Racing RBPT,1:36:21,70,2022
+7/3/2022,Europe,Great Britain,Silverstone Circuit,Carlos Sainz,Ferrari,2:17:50,52,2022
+7/10/2022,Europe,Austria,Red Bull Ring,Charles Leclerc,Ferrari,1:24:24,71,2022
+7/24/2022,Europe,France,Circuit Paul Ricard,Max Verstappen,Red Bull Racing RBPT,1:30:02,53,2022
+7/31/2022,Europe,Hungary,Hungaroring,Max Verstappen,Red Bull Racing RBPT,1:39:35,70,2022
+8/28/2022,Europe,Belgium,Circuit de Spa Francorchamps,Max Verstappen,Red Bull Racing RBPT,1:25:52,44,2022
+9/4/2022,Europe,Netherlands,Circuit Zandvoort,Max Verstappen,Red Bull Racing RBPT,1:36:42,72,2022
+9/11/2022,Europe,Italy,Autodromo Nazionale di Monza,Max Verstappen,Red Bull Racing RBPT,1:20:27,53,2022
+10/2/2022,Asia,Singapore,Marina Bay Street Circuit,Sergio Perez,Red Bull Racing RBPT,2:02:20,59,2022
+10/9/2022,Asia,Japan,Suzuka International Racing Course,Max Verstappen,Red Bull Racing RBPT,3:01:44,28,2022
+10/23/2022,North America,United States,Circuit of the Americas,Max Verstappen,Red Bull Racing RBPT,1:42:11,56,2022
+10/30/2022,North America,Mexico,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull Racing RBPT,1:38:36,71,2022
+11/13/2022,South America,Brazil,Autodromo José Carlos Pace,George Russell,Mercedes,1:38:34,71,2022
+11/20/2022,Asia,Abu Dhabi,Yas Marina Circuit,Max Verstappen,Red Bull Racing RBPT,1:27:45,58,2022
+3/5/2023,Asia,Sakhir,Bahrain International Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:33:56,57,2023
+3/19/2023,Asia,Saudi Arabia,Jeddah Corniche Circuit,Sergio Perez,Red Bull Racing Honda RBPT,1:21:14,50,2023
+4/2/2023,Oceania,Australia,Albert Park Circuit,Max Verstappen,Red Bull Racing Honda RBPT,2:32:38,58,2023
+4/30/2023,Asia,Azerbaijan,Baku City Circuit,Sergio Perez,Red Bull Racing Honda RBPT,1:32:42,51,2023
+5/7/2023,North America,United States,Miami International Autodrome,Max Verstappen,Red Bull Racing Honda RBPT,1:27:38,57,2023
+5/28/2023,Europe,Monaco,Circuit de Monaco,Max Verstappen,Red Bull Racing Honda RBPT,1:48:51,78,2023
+6/4/2023,Europe,Spain,Circuit de Barcelona Catalunya,Max Verstappen,Red Bull Racing Honda RBPT,1:27:57,66,2023
+6/18/2023,North America,Canada,Circuit Gilles Villeneuve,Max Verstappen,Red Bull Racing Honda RBPT,1:33:58,70,2023
+7/2/2023,Europe,Austria,Red Bull Ring,Max Verstappen,Red Bull Racing Honda RBPT,1:25:33,71,2023
+7/9/2023,Europe,Great Britain,Silverstone Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:25:16,52,2023
+7/23/2023,Europe,Hungary,Hungaroring,Max Verstappen,Red Bull Racing Honda RBPT,1:38:08,70,2023
+7/30/2023,Europe,Belgium,Circuit de Spa Francorchamps,Max Verstappen,Red Bull Racing Honda RBPT,1:22:30,44,2023
+8/27/2023,Europe,Netherlands,Circuit Zandvoort,Max Verstappen,Red Bull Racing Honda RBPT,2:24:04,72,2023
+9/3/2023,Europe,Italy,Autodromo Nazionale di Monza,Max Verstappen,Red Bull Racing Honda RBPT,1:13:41,51,2023
+9/17/2023,Asia,Singapore,Marina Bay Street Circuit,Carlos Sainz,Ferrari,1:46:37,62,2023
+9/24/2023,Asia,Japan,Suzuka International Racing Course,Max Verstappen,Red Bull Racing Honda RBPT,1:30:58,53,2023
+10/8/2023,Asia,Qatar,Lusail International Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:27:39,57,2023
+10/22/2023,North America,United States,Circuit of the Americas,Max Verstappen,Red Bull Racing Honda RBPT,1:35:21,56,2023
+10/29/2023,North America,Mexico,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull Racing Honda RBPT,2:02:30,71,2023
+11/5/2023,South America,Brazil,Autodromo José Carlos Pace,Max Verstappen,Red Bull Racing Honda RBPT,1:56:48,71,2023
+11/18/2023,North America,United States,Circuit of the Americas,Max Verstappen,Red Bull Racing Honda RBPT,1:29:08,50,2023
+11/26/2023,Asia,Abu Dhabi,Yas Marina Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:27:02,58,2023
+3/2/2024,Asia,Sakhir,Bahrain International Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:31:44,57,2024
+3/9/2024,Asia,Saudi Arabia,Jeddah Corniche Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:20:43,50,2024
+3/24/2024,Oceania,Australia,Albert Park Circuit,Carlos Sainz,Ferrari,1:20:26,58,2024
+4/7/2024,Asia,Japan,Suzuka International Racing Course,Max Verstappen,Red Bull Racing Honda RBPT,1:54:23,53,2024
+4/21/2024,Asia,China,Shanghai International Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:40:52,56,2024
+5/5/2024,North America,United States,Miami International Autodrome,Lando Norris,McLaren Mercedes,1:30:49,57,2024
+5/19/2024,Europe,Italy,Autodromo Internazionale Enzo e Dino Ferrari,Max Verstappen,Red Bull Racing Honda RBPT,1:25:25,63,2024
+5/26/2024,Europe,Monaco,Circuit de Monaco,Charles Leclerc,Ferrari,2:23:15,78,2024
+6/9/2024,North America,Canada,Circuit Gilles Villeneuve,Max Verstappen,Red Bull Racing Honda RBPT,1:45:47,70,2024
+6/23/2024,Europe,Spain,Circuit de Barcelona Catalunya,Max Verstappen,Red Bull Racing Honda RBPT,1:28:20,66,2024
+6/30/2024,Europe,Austria,Red Bull Ring,George Russell,Mercedes,1:24:22,71,2024
+7/7/2024,Europe,Great Britain,Silverstone Circuit,Lewis Hamilton,Mercedes,1:22:27,52,2024
+7/21/2024,Europe,Hungary,Hungaroring,Oscar Piastri,McLaren Mercedes,1:38:01,70,2024
+7/28/2024,Europe,Belgium,Circuit de Spa Francorchamps,Lewis Hamilton,Mercedes,1:19:57,44,2024
+8/25/2024,Europe,Netherlands,Circuit Zandvoort,Lando Norris,McLaren Mercedes,1:30:45,72,2024
+9/1/2024,Europe,Italy,Autodromo Nazionale di Monza,Charles Leclerc,Ferrari,1:14:40,53,2024
+9/15/2024,Asia,Azerbaijan,Baku City Circuit,Oscar Piastri,McLaren Mercedes,1:32:58,51,2024
+9/22/2024,Asia,Singapore,Marina Bay Street Circuit,Lando Norris,McLaren Mercedes,1:40:52,62,2024
+10/20/2024,North America,United States,Circuit of the Americas,Charles Leclerc,Ferrari,1:35:09,56,2024
+10/27/2024,North America,Mexico,Autódromo Hermanos Rodríguez,Carlos Sainz,Ferrari,1:40:55,71,2024
+11/3/2024,South America,Brazil,Autodromo José Carlos Pace,Max Verstappen,Red Bull Racing Honda RBPT,2:06:54,69,2024
+11/23/2024,North America,United States,Las Vegas Strip Circuit,George Russell,Mercedes,1:22:05,50,2024
+12/1/2024,Asia,Qatar,Lusail International Circuit,Max Verstappen,Red Bull Racing Honda RBPT,1:31:05,57,2024
+12/8/2024,Asia,Abu Dhabi,Yas Marina Circuit,Lando Norris,McLaren Mercedes,1:26:33,58,2024
+3/16/2025,Oceania,Australia,Albert Park Circuit,Lando Norris,McLaren,1:42:06,57,2025
+3/23/2025,Asia,China,Shanghai International Circuit,Oscar Piastri,McLaren,1:30:55,56,2025
+4/6/2025,Asia,Japan,Suzuka International Racing Course,Max Verstappen,Red Bull Racing,1:22:06,53,2025
+4/13/2025,Asia,Sakhir,Bahrain International Circuit,Oscar Piastri,McLaren,1:35:39,57,2025
+4/20/2025,Asia,Saudi Arabia,Jeddah Corniche Circuit,Oscar Piastri,McLaren,1:21:06,50,2025
+5/4/2025,North America,United States,Miami International Autodrome,Oscar Piastri,McLaren,1:28:51,57,2025
+5/18/2025,Europe,Italy,Autodromo Internazionale Enzo e Dino Ferrari,Max Verstappen,Red Bull Racing,1:31:33,63,2025
+5/25/2025,Europe,Monaco,Circuit de Monaco,Lando Norris,McLaren,1:40:33,78,2025
+6/1/2025,Europe,Spain,Circuit de Barcelona Catalunya,Oscar Piastri,McLaren,1:32:57,66,2025
+6/15/2025,North America,Canada,Circuit Gilles Villeneuve,George Russell,Mercedes,1:31:52,70,2025
+6/29/2025,Europe,Austria,Red Bull Ring,Lando Norris,McLaren,1:23:47,70,2025
+7/6/2025,Europe,Great Britain,Silverstone Circuit,Lando Norris,McLaren,1:37:15,52,2025
+7/27/2025,Europe,Belgium,Circuit de Spa Francorchamps,Oscar Piastri,McLaren,1:25:22,44,2025
+8/3/2025,Europe,Hungary,Hungaroring,Lando Norris,McLaren,1:35:21,70,2025
